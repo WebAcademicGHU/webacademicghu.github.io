@@ -66,7 +66,7 @@
   }
  ],
  "knowsAbout": [
-  "Tecnología educativa",
+  "Tecnologías digitales en educación",
   "Plataformización de la educación",
   "Alfabetización digital crítica",
   "Inteligencia artificial en educación",
@@ -307,6 +307,9 @@ section{padding:44px 0 48px;border-bottom:0}
 .eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:.75rem;font-weight:700}
 h2{font-size:clamp(1.625rem,2.8vw,2.125rem);padding-bottom:12px;border-bottom:2px solid var(--line);margin-bottom:24px}
 .intro h2{border-bottom:0;padding-bottom:0;max-width:none;text-wrap:pretty}
+/* Título en una línea en ordenador. --fit = ancho del título en una línea ÷ tamaño de letra (Roboto 700) + 3 % de margen; recalcular si cambia el título */
+.intro h2{--fit:28.45}.intro h2:lang(ca){--fit:25.37}.intro h2:lang(en){--fit:32.33}.intro h2:lang(pt){--fit:26.12}
+@supports (width:1cqi){@media screen and (min-width:960px){.intro{container-type:inline-size}.intro h2{font-size:clamp(1.75rem,100cqi / var(--fit) * var(--fs,1),2.75rem)}}}
 .card,.feat a.card,.press a,.media,.panel,.a11y,.stats,.seg,.tools input,.copy,.th,.proj .logo,.tog{border-radius:0!important}
 .seg button,.langs button{border-radius:0}
 .stats{border:0;background:transparent;gap:12px}
@@ -436,7 +439,7 @@ footer{border-top:1px solid var(--line);margin-top:24px;padding-top:20px}
 
 <main id="main" tabindex="-1">
 <section class="intro" id="inicio" aria-labelledby="h-inicio">
-  <p class="eyebrow" data-i="eb1">Tecnología educativa · Didáctica · Política educativa</p>
+  <p class="eyebrow" data-i="eb1">Tecnologías digitales en educación · Didáctica · Política educativa</p>
   <h2 id="h-inicio" data-i="h1">Criterio pedagógico frente a la plataformización de la escuela</h2>
   <p class="lead" data-i="lead"></p>
   <dl class="stats" id="stats"></dl>
@@ -559,7 +562,7 @@ fac:[`Facultad de Educación · Universitat de Barcelona`,`Facultat d'Educació 
 n1:[`Inicio`,`Inici`,`Home`,`Início`],n2:[`Investigación`,`Recerca`,`Research`,`Pesquisa`],n3:[`Proyectos`,`Projectes`,`Projects`,`Projetos`],
 n4:[`Publicaciones`,`Publicacions`,`Publications`,`Publicações`],n5:[`Divulgación`,`Divulgació`,`Outreach`,`Divulgação`],n6:[`Trayectoria`,`Trajectòria`,`Career`,`Trajetória`],
 n7:[`Transferencia`,`Transferència`,`Knowledge transfer`,`Transferência`],n8:[`Contacto`,`Contacte`,`Contact`,`Contato`],n9:[`Accesibilidad`,`Accessibilitat`,`Accessibility`,`Acessibilidade`],
-eb1:[`Tecnología educativa · Didáctica · Política educativa`,`Tecnologia educativa · Didàctica · Política educativa`,`Educational technology · Didactics · Education policy`,`Tecnologia educacional · Didática · Política educacional`],
+eb1:[`Tecnologías digitales en educación · Didáctica · Política educativa`,`Tecnologies digitals en educació · Didàctica · Política educativa`,`Digital technologies in education · Didactics · Education policy`,`Tecnologias digitais na educação · Didática · Política educacional`],
 h1:[`Criterio pedagógico frente a la plataformización de la escuela`,`Criteri pedagògic davant la plataformització de l'escola`,`Pedagogical judgement in the face of the platformisation of schooling`,`Critério pedagógico diante da plataformização da escola`],
 lead:[`Investigo cómo las plataformas digitales, los datos y la inteligencia artificial reconfiguran la escuela, la didáctica y la subjetividad, y qué criterio hace falta para decidir qué tecnología entra en las aulas.`,
 `Investigo com les plataformes digitals, les dades i la intel·ligència artificial reconfiguren l'escola, la didàctica i la subjectivitat, i quin criteri cal per decidir quina tecnologia entra a les aules.`,
@@ -716,7 +719,7 @@ const DOC=[
 [`2025 – @`,[`Coordinación de las asignaturas <i lang="es">Identidad y Desarrollo Profesional</i> (Educación Social, desde 2025) y <i lang="ca">Entorns, Processos i Recursos Tecnològics d'Aprenentatge</i> (Pedagogía, desde 2026)`,`Coordinació de les assignatures <i lang="es">Identidad y Desarrollo Profesional</i> (Educació Social, des del 2025) i <i lang="ca">Entorns, Processos i Recursos Tecnològics d'Aprenentatge</i> (Pedagogia, des del 2026)`,`Course coordinator: <i lang="es">Identidad y Desarrollo Profesional</i> (Social Education, since 2025) and <i lang="ca">Entorns, Processos i Recursos Tecnològics d'Aprenentatge</i> (Education, since 2026)`,`Coordenação das disciplinas <i lang="es">Identidad y Desarrollo Profesional</i> (Educação Social, desde 2025) e <i lang="ca">Entorns, Processos i Recursos Tecnològics d'Aprenentatge</i> (Pedagogia, desde 2026)`]],
 [`2024 – 2026`,[`Dirección de 15 trabajos de fin de grado y de máster en la Facultad de Educación`,`Direcció de 15 treballs de fi de grau i de màster a la Facultat d'Educació`,`Supervision of 15 bachelor's and master's theses at the Faculty of Education`,`Orientação de 15 trabalhos de conclusão de graduação e de mestrado na Faculdade de Educação`]],
 [`2018 – 2021`,[`Chile: <i lang="es">Nuevas Tecnologías y Ambientes de Aprendizaje</i>, <i lang="es">Tecnologías Digitales para el Aprendizaje y el Desarrollo Profesional Docente</i> (PUCV); didáctica general y evaluación en educación superior (Universidad Arturo Prat); seminario de grado (Universidad Andrés Bello)`,`Xile: <i lang="es">Nuevas Tecnologías y Ambientes de Aprendizaje</i>, <i lang="es">Tecnologías Digitales para el Aprendizaje y el Desarrollo Profesional Docente</i> (PUCV); didàctica general i avaluació en educació superior (Universidad Arturo Prat); seminari de grau (Universidad Andrés Bello)`,`Chile: <i lang="es">Nuevas Tecnologías y Ambientes de Aprendizaje</i>, <i lang="es">Tecnologías Digitales para el Aprendizaje y el Desarrollo Profesional Docente</i> (PUCV); general didactics and assessment in higher education (Universidad Arturo Prat); degree seminar (Universidad Andrés Bello)`,`Chile: <i lang="es">Nuevas Tecnologías y Ambientes de Aprendizaje</i>, <i lang="es">Tecnologías Digitales para el Aprendizaje y el Desarrollo Profesional Docente</i> (PUCV); didática geral e avaliação no ensino superior (Universidad Arturo Prat); seminário de graduação (Universidad Andrés Bello)`]],
-[`2014 – 2020`,[`Formación del profesorado universitario en docencia con TIC e integración de herramientas tecnológicas, International Center, Universidad de Chile`,`Formació del professorat universitari en docència amb TIC i integració d'eines tecnològiques, International Center, Universidad de Chile`,`Faculty development in ICT-supported teaching and educational technology tools, International Center, University of Chile`,`Formação de docentes universitários em ensino com TIC e integração de ferramentas tecnológicas, International Center, Universidad de Chile`]],
+[`2014 – 2020`,[`Formación del profesorado universitario en docencia con TIC e integración de herramientas tecnológicas, International Center, Universidad de Chile`,`Formació del professorat universitari en docència amb TIC i integració d'eines tecnològiques, International Center, Universidad de Chile`,`Faculty development in ICT-supported teaching and the integration of technology tools, International Center, University of Chile`,`Formação de docentes universitários em ensino com TIC e integração de ferramentas tecnológicas, International Center, Universidad de Chile`]],
 [`2014 – 2016`,[`Profesor de Filosofía en enseñanza básica (primaria) y media (secundaria), Colegio Rubén Castro (Chile)`,`Professor de Filosofia a l'ensenyament bàsic (primària) i mitjà (secundària), Colegio Rubén Castro (Xile)`,`Philosophy teacher in primary and secondary education, Colegio Rubén Castro (Chile)`,`Professor de Filosofia no ensino fundamental e médio, Colegio Rubén Castro (Chile)`]],
 [`2012`,[`Profesor de Filosofía, St. Margaret's School (Chile)`,`Professor de Filosofia, St. Margaret's School (Xile)`,`Philosophy teacher, St. Margaret's School (Chile)`,`Professor de Filosofia, St. Margaret's School (Chile)`]]
 ];
