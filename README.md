@@ -1,6 +1,6 @@
 # Web académica de Gustavo Herrera Urízar
 
-Archivos de la web publicada en https://webacademicghu.github.io/: una página estática (HTML, CSS y JavaScript, sin dependencias externas) en castellano, catalán, inglés y portugués.
+Archivos de la web publicada en https://gustavoherrerau.es/: una página estática (HTML, CSS y JavaScript, sin dependencias externas) en castellano, catalán, inglés y portugués.
 
 - `index.html`: la web completa (contenido, estilos y scripts).
 - `abs.json`: resúmenes de las publicaciones.
