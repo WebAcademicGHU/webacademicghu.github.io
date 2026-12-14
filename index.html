@@ -587,7 +587,7 @@ kw:[[`Plataformización`,`BigTech y derechos de la infancia`,`Alfabetización di
 [`Plataformització`,`BigTech i drets de la infància`,`Alfabetització digital crítica`,`IA en educació`,`Postdigital`,`Formació docent`,`Avaluació educativa`],
 [`Platformisation`,`Big Tech and children's rights`,`Critical digital literacy`,`AI in education`,`Postdigital`,`Teacher education`,`Educational assessment`],
 [`Plataformização`,`Big Tech e direitos da infância`,`Letramento digital crítico`,`IA na educação`,`Pós-digital`,`Formação docente`,`Avaliação educacional`]],
-st:[[`citas en Google Scholar`,`índice h`,`índice i10`,`publicaciones y recursos`],[`cites a Google Scholar`,`índex h`,`índex i10`,`publicacions i recursos`],[`citations in Google Scholar`,`h-index`,`i10-index`,`publications and resources`],[`citações no Google Scholar`,`índice h`,`índice i10`,`publicações e recursos`]],
+st:[[`citas en Google Scholar`,`índice h`,`índice i10`,`publicaciones, recursos y divulgación`],[`cites a Google Scholar`,`índex h`,`índex i10`,`publicacions, recursos i divulgació`],[`citations in Google Scholar`,`h-index`,`i10-index`,`publications, resources and outreach`],[`citações no Google Scholar`,`índice h`,`índice i10`,`publicações, recursos e divulgação`]],
 h2:[`Líneas de investigación`,`Línies de recerca`,`Research lines`,`Linhas de pesquisa`],
 photo:[`Foto`,`Foto`,`Photo`,`Foto`],
 lines:[
@@ -963,7 +963,7 @@ function apply(){
  $('photo').alt=t('alt');$('langs').setAttribute('aria-label',t('langs'));$('ids').setAttribute('aria-label',t('ids'));$('nav').setAttribute('aria-label',t('nav'));
  $('kw').setAttribute('aria-label',t('kwl'));$('q').placeholder=t('ph');
  document.querySelectorAll('#langs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
- const st=t('st');$('stats').innerHTML=[315,11,13,P.length].map((n,k)=>'<div><dt>'+st[k]+'</dt><dd>'+n+'</dd></div>').join('');
+ const st=t('st');$('stats').innerHTML=[315,11,13,P.length+M.length].map((n,k)=>'<div><dt>'+st[k]+'</dt><dd>'+n+'</dd></div>').join('');
  document.querySelector('footer').textContent='© '+new Date().getFullYear()+' Gustavo Herrera Urízar';
  $('kw').innerHTML=t('kw').map(k=>'<li>'+k+'</li>').join('');
  $('lines').innerHTML=t('lines').map(([h,d],k)=>{const m=LIMG[LI[k]];return '<article class="card line"><figure><img src="img/l'+(LI[k]+1)+'.jpg" alt="" width="720" height="405" loading="lazy" decoding="async"><figcaption>'+t('photo')+': <a href="'+esc(m[1])+'">'+esc(m[0])+'</a> · <a href="'+esc(m[4])+'">CC '+m[2].toUpperCase().replace('CC0','0')+' '+m[3]+'</a></figcaption></figure><div class="lb"><p class="n" aria-hidden="true">0'+(k+1)+'</p><h3>'+h+'</h3><p>'+d+'</p>'+lnk(k+1)+'</div></article>'}).join('');
