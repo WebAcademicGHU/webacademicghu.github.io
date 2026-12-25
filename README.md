@@ -6,5 +6,4 @@ Archivos de la web publicada en https://gustavoherrerau.es/: una página estáti
 - `abs.json`: resúmenes de las publicaciones.
 - `cv/`: CV abreviado en PDF en los cuatro idiomas.
 - `cov/` y `med/`: portadas de publicaciones, logos de proyectos y previsualizaciones de medios; sus derechos corresponden a sus titulares.
-- `img/`: fotografías de las líneas de investigación, con licencias Creative Commons; la autoría y la licencia de cada una figuran en la web.
-- `fonts.css`: tipografía Roboto incrustada, con licencia SIL Open Font License (`fonts-OFL.txt`).
+- `fonts.css`: tipografía Inter incrustada, con licencia SIL Open Font License (`fonts-OFL.txt`).

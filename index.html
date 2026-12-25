@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gustavo Herrera Urízar</title>
-<meta name="description" content="Gustavo Herrera Urízar, profesor lector de la Facultad de Educación de la Universitat de Barcelona. Investiga la plataformización de la escuela, la alfabetización digital crítica y la inteligencia artificial en educación.">
+<meta name="description" content="Gustavo Herrera Urízar, profesor de la Facultad de Educación de la Universitat de Barcelona. Investiga la plataformización de la escuela, la alfabetización digital crítica y la inteligencia artificial en educación.">
 <meta name="author" content="Gustavo Herrera Urízar">
-<meta name="theme-color" content="#0072ce">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://gustavoherrerau.es/">
 <meta property="og:url" content="https://gustavoherrerau.es/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Gustavo Herrera Urízar · Universitat de Barcelona">
-<meta property="og:description" content="Gustavo Herrera Urízar, profesor lector de la Facultad de Educación de la Universitat de Barcelona. Investiga la plataformización de la escuela, la alfabetización digital crítica y la inteligencia artificial en educación.">
+<meta property="og:description" content="Gustavo Herrera Urízar, profesor de la Facultad de Educación de la Universitat de Barcelona. Investiga la plataformización de la escuela, la alfabetización digital crítica y la inteligencia artificial en educación.">
 <meta property="og:image" content="https://gustavoherrerau.es/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Gustavo Herrera Urízar, profesor lector de la Universitat de Barcelona">
+<meta property="og:image:alt" content="Gustavo Herrera Urízar, profesor de la Universitat de Barcelona">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="ca_ES">
 <meta property="og:locale:alternate" content="en_GB">
@@ -33,7 +33,7 @@
  "name": "Gustavo Herrera Urízar",
  "givenName": "Gustavo",
  "familyName": "Herrera Urízar",
- "jobTitle": "Profesor Lector",
+ "jobTitle": "Profesor",
  "url": "https://gustavoherrerau.es/",
  "image": "https://gustavoherrerau.es/foto.jpg",
  "email": "mailto:gustavo.herrera@ub.edu",
@@ -92,462 +92,218 @@
 }
 </script>
 <style>
-/* VOICE: perfil académico serio y sereno, como la ficha de un profesor en una buena facultad.
-   IDEA: la página de créditos de una revista: una columna fija con la persona, el texto corrido a la derecha.
-   PICTURE: el retrato enmarcado arriba de la columna, con nombre, cargo e identificadores.
-   COLOUR and TYPE: blanco y tinta, un azul cobalto profundo como único acento, gris muy claro para bandas; Source Serif 4 en títulos, Inter en texto.
-   LAYOUT: barra lateral fija a la izquierda en escritorio; en móvil, cabecera apilada y menú horizontal. */
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0f1115);--panel:light-dark(#f5f6f8,#161a20);--ink:light-dark(#14171c,#eceef2);--soft:light-dark(#555c66,#a9b0bb);
---line:light-dark(#e3e6ea,#262b33);--acc:light-dark(#1c3fa8,#8fa8ff);--accbg:light-dark(#eaeffc,#1b2340);--serif:'Source Serif 4',Georgia,serif}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--alt:light-dark(#f5f5f7,#161617);--tile:light-dark(#f5f5f7,#1d1d1f);--tile2:light-dark(#fff,#242426);--ink:light-dark(#1d1d1f,#f5f5f7);--soft:light-dark(#66666b,#a1a1a6);--line:light-dark(#d2d2d7,#3a3a3d);--acc:light-dark(#0066cc,#4aa8ff);--btn:#0071e3;
+--s:.875rem;--m:1.0625rem;--l:1.3125rem;--xl:1.75rem;--xxl:clamp(2.25rem,5vw,3.5rem);--f:-apple-system,BlinkMacSystemFont,Inter,'Helvetica Neue',Arial,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-hc]{--soft:var(--ink);--line:light-dark(#5b5b60,#b0b0b5);--acc:light-dark(#00427c,#b3dbff);--btn:#004a94}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 Roboto,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--serif);margin:0;line-height:1.15;text-wrap:balance;font-weight:600}
-p{margin:0}a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
-.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:var(--ink);color:var(--bg);padding:8px 14px;z-index:30}
-.layout{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,310px) minmax(0,1fr);gap:0 clamp(32px,5vw,80px);padding:0 max(4vw,16px)}
-/* barra lateral */
-aside{position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto;padding:48px 0 32px;display:flex;flex-direction:column;gap:22px;scrollbar-width:thin}
-.photo{width:180px;height:auto;aspect-ratio:1;border-radius:6px;object-fit:cover;display:block;box-shadow:0 1px 2px rgb(0 0 0/.08),0 10px 30px -12px rgb(0 0 0/.35)}
-.name{font-size:1.875rem;font-weight:700;letter-spacing:-.01em}
-.role{color:var(--soft);font-size:0.9375rem;line-height:1.5;margin-top:8px}
-.role b{color:var(--ink);font-weight:600}
-.menu{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.menu a{display:flex;align-items:center;min-height:40px;color:var(--soft);font-weight:500;font-size:0.9375rem;border-bottom:1px solid var(--line);padding-left:12px;border-left:2px solid transparent}
-.menu a:hover{color:var(--ink);text-decoration:none}
-.menu a.on{color:var(--ink);border-left-color:var(--acc)}
-.ids{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
-.ids a{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:999px;font-size:0.84375rem;font-weight:500;color:var(--ink)}
-.ids a:hover{border-color:var(--acc);color:var(--acc);text-decoration:none}
-.ids svg{width:15px;height:15px}
-.mailside{font-size:0.90625rem;overflow-wrap:anywhere}
-/* contenido */
-main{padding:48px 0 24px}
-section{padding:36px 0 44px;border-bottom:1px solid var(--line)}
-section:last-of-type{border-bottom:0}
-.eyebrow{font-size:0.875rem;font-weight:600;color:var(--acc);margin-bottom:10px}
-h2{font-size:clamp(1.75rem,3vw,2.25rem);letter-spacing:-.01em;margin-bottom:20px}
-.intro h2{font-size:clamp(1.875rem,3.6vw,2.75rem);line-height:1.12;max-width:30ch}
-.intro .lead{font-size:clamp(1.125rem,1.4vw,1.25rem);color:var(--soft);max-width:none;margin-top:18px}
-.body p{max-width:68ch;color:var(--ink)}.body p+p{margin-top:14px}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:32px}
-.stats div{background:var(--bg);padding:18px 18px 16px}
-.stats b{display:block;font-family:var(--serif);font-size:2.125rem;font-weight:700;line-height:1}
-.stats span{font-size:0.84375rem;color:var(--soft)}
-.kw{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
-.kw li{font-size:0.84375rem;padding:5px 12px;border-radius:999px;background:var(--accbg);color:var(--acc);font-weight:500}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
-.card{border:1px solid var(--line);border-radius:8px;padding:22px;background:var(--bg)}
-.card .n{font-family:var(--serif);font-size:0.9375rem;color:var(--acc);font-weight:600}
-.card h3{font-size:1.1875rem;margin:6px 0 8px}
-.card p{color:var(--soft);font-size:0.9375rem}
-.proj{list-style:none;margin:0;padding:0}
-.proj li{display:grid;grid-template-columns:minmax(0,96px) minmax(0,1fr);gap:4px 24px;padding:18px 0;border-top:1px solid var(--line)}
-.proj .yr{font-size:0.875rem;color:var(--soft);font-variant-numeric:tabular-nums;white-space:nowrap;padding-top:2px}
-.proj h3{font-size:1.125rem}
-.proj p{color:var(--soft);font-size:0.9375rem;margin-top:4px}
-.badge{display:inline-block;font:600 0.75rem Roboto,sans-serif;color:#0b6b3a;background:light-dark(#e3f4ea,#13301f);border-radius:4px;padding:2px 7px;margin-left:8px;vertical-align:3px}
-.badge.ip{}
-h3.sub{font:600 0.84375rem Roboto,sans-serif;color:var(--soft);margin:30px 0 6px}h3.sub:first-of-type{margin-top:0}
-/* publicaciones */
-.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-bottom:34px}
-.feat a.card{display:flex;flex-direction:column;gap:8px;color:var(--ink);transition:border-color .2s,transform .2s}
-.feat a.card:hover{border-color:var(--acc);text-decoration:none;transform:translateY(-2px)}
-.feat .j{font-size:0.84375rem;color:var(--acc);font-weight:600}
-.feat .t{font-family:var(--serif);font-size:1.125rem;font-weight:600;line-height:1.3}
-.feat .w{font-size:0.84375rem;color:var(--soft);margin-top:auto}
-.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
-.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;padding:3px;gap:3px;background:var(--panel)}
-.seg button{min-height:38px;padding:0 14px;border:0;border-radius:6px;background:transparent;color:var(--soft);font:500 0.90625rem Roboto,sans-serif;cursor:pointer}
-.seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 3px rgb(0 0 0/.12)}
-.tools input{flex:1 1 220px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:1rem Roboto,sans-serif}
-.count{font-size:0.84375rem;color:var(--soft);margin:4px 0 10px}
-.year{display:grid;grid-template-columns:minmax(0,72px) minmax(0,1fr);gap:0 20px;border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
-.year>.x{font-family:var(--serif);font-size:1.375rem;font-weight:700;color:var(--soft);font-variant-numeric:tabular-nums}
-.pub{padding:0 0 16px}
-.pub .t{font-family:var(--serif);font-size:1.0625rem;font-weight:600;line-height:1.35}
-.pub .t a{color:var(--ink)}.pub .t a:hover{color:var(--acc)}
-.pub .m{font-size:0.875rem;color:var(--soft);margin-top:3px}
-.pub .m i{color:var(--ink);font-style:italic}
-.nb{font-size:0.75rem;color:var(--soft);font-weight:500}.ty{font-size:0.75rem;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-left:4px;white-space:nowrap}.pub .m b{color:var(--ink);font-weight:600}.seg{flex-wrap:wrap}
-.cit{white-space:nowrap;font-size:0.78125rem;font-weight:600;color:var(--acc);background:var(--accbg);padding:1px 7px;border-radius:4px;margin-left:4px}
-.empty{padding:20px 0;color:var(--soft)}
-/* divulgación */
-.press{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
-.press a{display:flex;flex-direction:column;gap:6px;height:100%;padding:20px 22px;border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:8px;color:var(--ink)}
-.press a:hover{border-color:var(--acc);text-decoration:none}
-.press .src{font-size:0.84375rem;color:var(--soft)}
-.press .tt{font-family:var(--serif);font-size:1.125rem;font-weight:600;line-height:1.3}
-.media{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 28px;align-items:center;padding:24px;border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:8px}
-.media .src{font-size:0.84375rem;color:var(--soft)}
-.media h3{font-size:1.3125rem;margin:4px 0 6px}
-.media a.btn,.cta a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:var(--acc);color:#fff;font-weight:600;white-space:nowrap}
-.media a.btn:hover,.cta a:hover{text-decoration:none;filter:brightness(1.1)}
-/* trayectoria */
-.tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:1px solid var(--line)}
-.tl li{position:relative;padding:0 0 16px}
-.tl li::before{content:'';position:absolute;left:-23px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
-.tl b{display:block;font-size:0.84375rem;color:var(--soft);font-weight:600;font-variant-numeric:tabular-nums}
-.tl span{font-size:0.96875rem}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px 40px}
-/* transferencia */
-.panel{background:var(--panel);border-radius:10px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 32px;align-items:end}
-.panel p{color:var(--soft);max-width:62ch}.panel p+p{margin-top:10px}
-.panel h3{font-size:1.5rem;margin-bottom:10px}
-.contact{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
-.mail{font-family:var(--serif);font-size:clamp(1.375rem,2.6vw,1.875rem);font-weight:600;color:var(--ink);overflow-wrap:anywhere}
-.copy{min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:500 0.90625rem Roboto,sans-serif;cursor:pointer}
-.status{margin-left:8px;font-size:0.84375rem;color:var(--acc)}
-.addr{color:var(--soft);margin-top:14px;font-size:0.9375rem}
-footer{padding:24px 0 40px;font-size:0.8125rem;color:var(--soft)}
-@media(max-width:980px){
- .layout{grid-template-columns:minmax(0,1fr)}
- aside{position:static;height:auto;overflow:visible;padding:32px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 22px;align-items:center}
- .photo{width:120px;grid-row:span 2}
- .who{align-self:end}.ids{align-self:start}
- .menu,.mailside{grid-column:1/-1}
- .menu{display:flex;overflow-x:auto;border-top:1px solid var(--line);border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5;scrollbar-width:none}
- .menu li{flex:none}.menu a{border:0;padding:0 12px;min-height:44px}.menu a.on{box-shadow:inset 0 -2px var(--acc)}
- .mailside{display:none}
- main{padding-top:8px}
+html{font-size:calc(100% * var(--fs,1));scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--m)/1.5 var(--f);letter-spacing:-.011em;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-weight:600;margin:0;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+:root[data-ul] a,.prose p a,.note a{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}main:focus,section:focus,h3:focus{outline:none}
+button,input,select{font:inherit;letter-spacing:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:8px;background:var(--ink);color:var(--bg);padding:8px 16px;z-index:30}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none!important}
+.wrap,.c{max-width:1068px;margin-inline:auto;padding-inline:22px}
+.bar{position:sticky;top:0;z-index:10;background:light-dark(rgb(255 255 255/.94),rgb(0 0 0/.88));-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid light-dark(rgb(0 0 0/.1),rgb(255 255 255/.14))}
+.bar .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:0 24px}
+.brand{color:var(--ink);font-weight:600;font-size:var(--m);white-space:nowrap;visibility:hidden}.past .brand{visibility:visible}
+.menu{display:flex;gap:30px;overflow-x:auto;scrollbar-width:none}.menu li{flex:none}
+.menu a{display:flex;align-items:center;min-height:52px;font-size:var(--s);color:var(--ink)}.menu a:hover{color:var(--acc);text-decoration:none}.menu a.on{color:var(--acc);font-weight:500}
+.langs{display:flex;justify-self:end;margin-right:-10px}.langs button{min-width:38px;min-height:44px;font-size:var(--s);color:var(--soft)}.langs button:hover{color:var(--acc)}
+.langs button[aria-pressed=true]{color:var(--ink);font-weight:600}
+.hero{text-align:center;padding:clamp(40px,5vw,60px) 22px clamp(56px,7vw,88px)}
+.photo{display:block;width:152px;height:152px;border-radius:50%;object-fit:cover;margin:0 auto 28px}
+.hero h1{font-size:clamp(2.75rem,8vw,5.5rem);line-height:1.04;letter-spacing:-.035em}
+.role{color:var(--soft);font-size:var(--l);margin-top:16px;text-wrap:balance}
+.role{line-height:1.4}.phd{margin-top:16px;display:grid;gap:4px;color:var(--soft);text-wrap:balance}
+.say{font-size:var(--xl);line-height:1.2;letter-spacing:-.02em;font-weight:500;max-width:22em;margin:28px auto 0;text-wrap:balance}
+.go{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 24px;border-radius:999px;border:1px solid var(--acc);color:var(--acc);font-size:var(--m);text-align:center;transition:background-color .2s,color .2s}
+.btn:hover{background:var(--btn);border-color:var(--btn);color:#fff;text-decoration:none}.btn.k{background:var(--btn);border-color:var(--btn);color:#fff}.btn.k:hover{background:#0062c4}
+.ids{display:flex;flex-wrap:wrap;justify-content:center;gap:0 28px;margin-top:20px}.ids a{display:inline-flex;align-items:center;min-height:44px}.ids a::after{content:"›";margin-inline-start:.3em;font-size:1.15em;line-height:1}
+main>section{padding-block:clamp(72px,10vw,128px)}main>section:nth-of-type(odd){background:var(--alt);--tile:var(--tile2)}
+main>section>.c>h2{font-size:var(--xxl);letter-spacing:-.03em;text-align:center;line-height:1.08;margin-bottom:clamp(32px,5vw,56px)}
+.big{font-size:var(--xl);text-align:center;margin:clamp(64px,8vw,96px) 0 28px}
+.note{font-size:var(--s);color:var(--soft)}
+.prose{display:grid;gap:18px;max-width:692px;margin-inline:auto}.prose .lead{font-size:var(--xl);font-weight:600;line-height:1.25;letter-spacing:-.02em;margin-bottom:12px;text-wrap:pretty}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 20px;margin-top:clamp(56px,7vw,80px);text-align:center}
+.stats div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:6px}.stats dd{font-size:clamp(2.75rem,6vw,4rem);font-weight:600;letter-spacing:-.04em;line-height:1}.stats dt{font-size:var(--s);color:var(--soft);text-wrap:balance}
+.kw{text-align:center;margin:44px auto 0;max-width:692px;text-wrap:balance}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.tile{position:relative;background:var(--tile);border-radius:28px;padding:30px 28px}
+.tile h4,.hd{font-size:var(--l);font-weight:600;line-height:1.25;letter-spacing:-.018em}
+.tile time{display:block;font-size:var(--s);color:var(--soft);margin-bottom:10px}.hd a{color:var(--ink)}.hd a:hover{color:var(--acc);text-decoration:none}.hd i{font-style:normal}
+.tile .more{margin-top:12px;font-size:var(--s);color:var(--soft)}
+.ic{display:block;width:44px;height:44px;color:var(--acc);margin-bottom:22px}
+.tile h4+p{color:var(--soft);margin-top:12px}#lines>li{display:flex;flex-direction:column}.lnk{display:flex;flex-direction:column;align-items:flex-start;margin-top:auto;padding-top:14px}.lnk a{display:inline-flex;align-items:center;min-height:44px}.lnk a::after{content:"›";margin-inline-start:.3em;font-size:1.15em;line-height:1}
+.list{background:var(--tile);border-radius:28px;padding:8px 32px}
+.rows>li{display:grid;grid-template-columns:148px minmax(0,1fr);gap:4px 28px;padding-block:22px;border-top:1px solid var(--line)}.rows>li:first-child{border-top:0}
+.rows .y,.rows time{font-size:var(--s);color:var(--soft);line-height:1.8;font-variant-numeric:tabular-nums}
+.rows h4,.rows .tt{display:block;font-size:var(--m);font-weight:600;line-height:1.35;letter-spacing:-.014em;color:var(--ink)}.rows .tt{font-size:var(--l);letter-spacing:-.018em}.rows .tt:hover{color:var(--acc);text-decoration:none}
+.rows p{color:var(--soft);margin-top:4px;max-width:70ch}.rows p b{font-weight:600;color:var(--ink)}
+#press>li{grid-template-columns:minmax(0,1fr) auto}
+.pfil{display:flex;flex-direction:column;align-items:center;gap:8px;margin-bottom:24px}
+.ctr{text-align:center}
+.tog{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;margin-top:36px;padding:8px 24px;border-radius:999px;border:1px solid var(--acc);color:var(--acc)}
+.tog:hover{background:var(--btn);border-color:var(--btn);color:#fff}
+.tog::after,summary::after{content:"";flex:none;width:.5em;height:.5em;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-25%) rotate(45deg)}
+.tog[aria-expanded=true]::after,details[open]>summary::after{transform:translateY(25%) rotate(225deg)}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;padding-block:14px;line-height:1.25;cursor:pointer;font-size:var(--l);font-weight:600;letter-spacing:-.018em;list-style:none}summary::-webkit-details-marker{display:none}summary:hover{color:var(--acc)}
+details>div{padding:0 0 36px}.acc{margin-top:40px}.list details{border-bottom:0}.list>details:first-child{border-top:0}
+#past{margin-top:20px;background:var(--tile);border:0;border-radius:28px;padding-inline:32px}#past>div{padding-bottom:12px}#past .rows>li:first-child{border-top:1px solid var(--line)}
+.dark{color-scheme:dark;background:#000;color:#f5f5f7;border-radius:28px;padding:clamp(44px,7vw,80px) clamp(24px,6vw,72px);text-align:center;margin-top:clamp(64px,8vw,96px)}
+:root[data-theme=dark] .dark{background:#242426}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .dark{background:#242426}}
+.dark h3{font-size:var(--m);color:#a1a1a6;letter-spacing:-.011em}.dark .lead{font-size:clamp(1.75rem,4vw,2.5rem);font-weight:600;line-height:1.12;letter-spacing:-.025em;margin:12px auto 0;max-width:18em;text-wrap:balance}
+.dark p:not(.lead){color:#c7c7cc;max-width:620px;margin:18px auto 0}.dark .btn{margin-top:32px}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.feat li{position:relative;background:var(--tile);border-radius:28px;padding:36px 26px 30px;text-align:center}
+.feat .th{width:132px;margin:0 auto 26px;border-radius:6px;box-shadow:0 14px 34px -10px rgb(0 0 0/.35),0 2px 6px rgb(0 0 0/.1);border:0}
+.feat .tt{display:block;font-weight:600;line-height:1.3;letter-spacing:-.016em;color:var(--ink);text-wrap:balance}.feat .tt:hover{color:var(--acc);text-decoration:none}.feat .tt::after,.tile .hd a::after{content:"";position:absolute;inset:0;border-radius:28px}
+.feat .note{margin-top:10px}.feat .th{transition:transform .35s ease}.feat li:hover .th{transform:translateY(-4px)}
+.th{display:block;aspect-ratio:3/4;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:4px}
+.th img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.ph{display:grid;gap:5px;padding:9px;align-content:start}.ph i{height:2px;background:#c7c7cc}.ph i:nth-child(2n){width:65%}
+#all{margin-top:48px}.tools{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:16px}
+.tools input,select{min-height:48px;padding:0 18px;border:1px solid light-dark(#86868b,#7c7c80);border-radius:14px;background:var(--bg);color:var(--ink);font-size:var(--m);max-width:100%}
+.tools input{flex:1 1 240px}
+.seg{display:flex;flex-basis:100%;gap:4px;padding:4px;background:light-dark(#e8e8ed,#2a2a2d);border-radius:14px;overflow-x:auto;scrollbar-width:none}
+.seg button{flex:1 0 auto;min-height:44px;padding:0 14px;font-size:var(--s);border-radius:10px}.seg button:hover{color:var(--acc)}.seg button[aria-pressed=true]{background:light-dark(#fff,#55555a);font-weight:600;box-shadow:0 1px 4px rgb(0 0 0/.14);color:var(--ink)}.nb{font-weight:400}
+.year{margin-top:48px}.year>h4{font-size:var(--xl);margin-bottom:12px}
+.pub{display:grid;grid-template-columns:56px minmax(0,1fr);gap:20px;align-items:start;padding-block:22px;border-top:1px solid var(--line)}
+.pub .t{font-weight:600;line-height:1.35;letter-spacing:-.014em}.pub .t a{color:var(--ink)}.pub .t a:hover{color:var(--acc);text-decoration:none}
+.pub .m{font-size:var(--s);color:var(--soft);margin-top:4px}.pub .m b{font-weight:600;color:var(--ink)}
+.oa{white-space:nowrap;text-decoration:underline;text-underline-offset:3px}.oa svg{vertical-align:-1px;margin-right:3px}
+.acts{display:flex;gap:24px}.dis{min-height:36px;font-size:var(--s);color:var(--acc)}.dis:hover{text-decoration:underline;text-underline-offset:3px}.dis::after{content:" +"}.dis[aria-expanded=true]::after{content:" –"}
+.dp{margin:8px 0;padding:20px 22px;background:var(--tile);border-radius:18px;max-width:76ch;font-size:var(--s)}.dp .apa{overflow-wrap:anywhere}.cbt,.abl{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:8px}
+.dp button{min-height:40px;font-size:var(--s);color:var(--acc)}.dp button:hover,.dp button[aria-pressed=true]{text-decoration:underline;text-underline-offset:3px}
+.dp pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:var(--s);background:var(--bg);border-radius:10px;padding:12px}
+.empty{color:var(--soft);padding-block:16px}
+.svl{display:grid;gap:10px;margin-top:18px;max-width:70ch}.svl li{padding-inline-start:20px;position:relative}.svl li::before{content:"•";position:absolute;left:2px;color:var(--soft)}
+#contacto{text-align:center}.mail{font-size:clamp(1.375rem,5.4vw,2.5rem);font-weight:600;letter-spacing:-.03em;overflow-wrap:anywhere}
+#contacto .btn{margin-top:28px}.addr{color:var(--soft);margin-top:32px}
+footer{border-top:1px solid var(--line);background:var(--alt);padding-block:8px 32px}footer details,footer details:last-of-type{border:0}
+footer summary{font-size:var(--s);font-weight:500;min-height:52px;justify-content:flex-start;letter-spacing:0}.a11y{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:center;margin-bottom:20px}
+footer .prose{margin:0}.ctl{display:flex;align-items:center;gap:12px}.a11y button{min-width:44px;min-height:44px;color:var(--acc)}.a11y button:disabled{color:var(--soft);cursor:not-allowed}
+.sw{display:inline-block;width:42px;height:26px;border-radius:99px;background:light-dark(#86868b,#636366);margin-inline-end:10px;vertical-align:-8px;position:relative}.sw::after{content:"";position:absolute;inset:3px auto 3px 3px;width:20px;border-radius:50%;background:#fff;transition:transform .2s}.a11y [aria-pressed=true] .sw{background:var(--btn)}.a11y [aria-pressed=true] .sw::after{transform:translateX(16px)}
+@media(max-width:900px){.grid,.feat{grid-template-columns:repeat(2,minmax(0,1fr))}#news:not(.open)>:last-child:nth-child(odd),#lines>:last-child{grid-column:1/-1}.brand{display:none}.bar .wrap{grid-template-columns:minmax(0,1fr) auto}.menu{gap:24px}}
+@media(max-width:640px){
+ .bar{top:-45px}.bar .wrap{display:flex;flex-direction:column-reverse;align-items:stretch;padding-inline:0}.langs{align-self:center;margin:0}.menu{gap:20px;padding-inline:22px}.menu a{min-height:48px}
+ .grid,.feat{grid-template-columns:minmax(0,1fr);gap:14px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rows>li,#press>li{grid-template-columns:minmax(0,1fr)}.list,#past{padding-inline:22px;border-radius:22px}.tile,.feat li,.dark{border-radius:22px}#press time{order:-1;line-height:1.4}
+ .feat{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-22px;padding:4px 22px 20px;scroll-padding-inline:22px;scrollbar-width:none}.feat li{flex:0 0 78%;scroll-snap-align:start}
+ .lnk{flex-direction:row;flex-wrap:wrap;gap:0 22px}.prose .lead{font-size:1.5rem}
 }
-@media(max-width:600px){
- aside{grid-template-columns:minmax(0,1fr)}.photo{width:132px;grid-row:auto}
- .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
- .proj li,.year{grid-template-columns:minmax(0,1fr)}.year>.x{font-size:1.1875rem}
- .media,.panel{grid-template-columns:minmax(0,1fr)}
-}
-html{font-size:calc(100% * var(--fs,1))}
-.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-main:focus{outline:none}
-p a,.count a{text-decoration:underline;text-underline-offset:3px}
-.cta a,.media a.btn{color:light-dark(#fff,#0f1115)!important}
-.langs{display:inline-flex;border:1px solid var(--line);border-radius:8px;padding:3px;gap:3px;background:var(--panel);align-self:start}
-.langs button{min-width:44px;min-height:36px;border:0;border-radius:6px;background:transparent;color:var(--soft);font:600 .8125rem Roboto,sans-serif;cursor:pointer}
-.langs button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 3px rgb(0 0 0/.15)}
-.badge{color:light-dark(#0b6b3a,#9be3b8)!important;background:light-dark(#e3f4ea,#163a26)!important}
-.stats dt{font-size:.84375rem;color:var(--soft);order:2}.stats dd{margin:0;font-family:var(--serif);font-size:2.125rem;font-weight:700;line-height:1;order:1}
-.stats div{display:flex;flex-direction:column;gap:6px}
-.feat{list-style:none;padding:0}.feat li{display:flex}.feat a.card{flex:1}
-.year>h4{margin:0;font-family:var(--serif);font-size:1.375rem;font-weight:700;color:var(--soft);font-variant-numeric:tabular-nums}
-.year ul{list-style:none;margin:0;padding:0}.pub p{margin:0}
-.proj h4{font-family:var(--serif);font-size:1.125rem;font-weight:600;margin:0;line-height:1.3}
-.press .src+.tt{margin-top:2px}
-.a11y{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;padding:20px 22px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
-.ctl{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-weight:500}
-.a11y .seg button{min-width:48px;min-height:44px;color:var(--ink)}
-.a11y .seg button:disabled{opacity:.45;cursor:not-allowed}
-.tog{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 14px 0 8px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font:500 .9375rem Roboto,sans-serif;cursor:pointer}
-.sw{width:36px;height:22px;border-radius:999px;background:var(--line);position:relative;transition:background .15s}
-.sw::after{content:'';position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgb(0 0 0/.3);transition:transform .15s}
-.tog[aria-pressed=true] .sw{background:var(--acc)}.tog[aria-pressed=true] .sw::after{transform:translateX(14px)}
-.a11y .count{flex-basis:100%;margin:0;min-height:1.4em}
-:root[data-hc]{--soft:var(--ink);--line:light-dark(#5b6270,#a4acb8);--acc:light-dark(#0a2a80,#c3d0ff);--accbg:light-dark(#dfe6fb,#1b2340)}
-:root[data-hc] .card,:root[data-hc] .press a,:root[data-hc] .panel,:root[data-hc] .a11y{border-width:2px}
-:root[data-hc] a:focus-visible,:root[data-hc] button:focus-visible,:root[data-hc] input:focus-visible{outline-width:3px}
-:root[data-ul] main a,:root[data-ul] aside .mailside{text-decoration:underline;text-underline-offset:3px}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.feat a.card:hover{transform:none}}
-@media(max-width:980px){.langs{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}.feat li:hover .th{transform:none}}
+@media print{.bar,.go,.acts,.tools,.tog,.th{display:none!important}}
 
-.pub{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;align-items:start}
-.th{display:block;width:56px;aspect-ratio:3/4;border-radius:3px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 1px 2px rgb(0 0 0/.08);text-decoration:none}
-.th img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
-a.th:hover{border-color:var(--acc)}
-.ph{display:flex;flex-direction:column;gap:4px;height:100%;padding:7px 6px;background:var(--panel);border-top:4px solid var(--acc)}
-.ph span{font-size:.4375rem;line-height:1.15;font-weight:700;letter-spacing:0;hyphens:none;overflow-wrap:normal;word-break:normal;text-transform:uppercase;color:var(--soft);margin-bottom:3px}
-.ph i{display:block;height:3px;border-radius:2px;background:var(--line)}.ph i:nth-of-type(2n){width:70%}
-.ph-cap{border-top-color:#8a5a00}.ph-con{border-top-color:#1f7a4a}.ph-otro{border-top-color:#6b4bb8}.ph-rec{border-top-color:#a3364e}
-.feat a.card{display:grid;grid-template-columns:72px minmax(0,1fr);grid-auto-rows:min-content;column-gap:16px;row-gap:6px;align-items:start}.feat a.card .th{width:72px;grid-row:1/span 3}.feat a.card>span:not(.th){grid-column:2}.feat a.card .th .ph span{font-size:.625rem}
-.proj .logo{display:inline-flex;align-items:center;height:56px;padding:6px 10px;margin-bottom:10px;background:#fff;border:1px solid var(--line);border-radius:6px}
-.proj .logo img{height:100%;width:auto;max-width:180px;object-fit:contain}
-.proj .logo.pic{padding:0;overflow:hidden;background:#000}.proj .logo.pic img{max-width:none}
-@media print{.th,.proj .logo{display:none}.pub{display:block}}
-
-/* ===== Identidad visual UB: azul institucional #0072ce, Roboto, esquinas rectas, bandas azul claro ===== */
-:root{--bg:light-dark(#ffffff,#0f1216);--panel:light-dark(#eff4fd,#141c27);--ink:light-dark(#1d1d1b,#eceef2);--soft:light-dark(#555555,#a9b0bb);
---line:light-dark(#dcdcdc,#2a3038);--acc:light-dark(#0072ce,#6cb6f2);--accbg:light-dark(#e6f1fb,#152638);--ub:#0072ce;--ubd:#005a9e;--serif:Roboto,system-ui,sans-serif}
-:root[data-hc]{--acc:light-dark(#004a87,#a9d4ff);--line:light-dark(#5b6270,#a4acb8)}
-body{font-family:Roboto,system-ui,sans-serif}
-h1,h2,h3,h4{font-family:Roboto,system-ui,sans-serif!important;font-weight:700!important;letter-spacing:0}
-.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,16px)}
-.ubtop{border-bottom:1px solid var(--line);background:var(--bg)}
-.ubtop .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;flex-wrap:wrap}
-.brand{display:flex;flex-direction:column;line-height:1.15;color:var(--ink)}
-.brand:hover{text-decoration:none}
-.brand .bn{font-size:1.25rem;font-weight:700}
-.brand .bs{font-size:.8125rem;font-weight:500;color:var(--soft);text-transform:uppercase;letter-spacing:.06em;margin-top:3px}
-.langs{border-radius:0;padding:0;gap:0;background:transparent;border:0}
-.langs button{border-radius:0;min-height:40px;font-weight:700;color:var(--ink);border-bottom:3px solid transparent}
-.langs button[aria-pressed=true]{background:transparent;box-shadow:none;color:var(--acc);border-bottom-color:var(--acc)}
-.hero{background:var(--ub);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 32px;align-items:center;padding-top:36px;padding-bottom:36px}
-.hero .photo{width:150px;height:150px;border-radius:50%;border:4px solid #fff;box-shadow:0 2px 10px rgb(0 0 0/.25);grid-row:span 2}
-.hero .name{font-size:clamp(1.75rem,3.4vw,2.5rem);color:#fff}
-.hero .role{color:#fff;font-size:1rem;margin-top:8px}
-.hero .role b{color:#fff;font-weight:700}
-.hero .ids{align-self:start}
-.hero .ids a{border-radius:2px;border-color:rgb(255 255 255/.75);color:#fff;background:transparent}
-.hero .ids a:hover{background:#fff;color:var(--ubd);border-color:#fff}
-.hero a:focus-visible{outline-color:#fff}
-.mainnav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 2px 6px rgb(0 0 0/.06)}
-.mainnav .menu{display:flex;flex-wrap:nowrap;overflow-x:auto;border:0;scrollbar-width:none;gap:4px}
-.mainnav .menu li{flex:none}
-.mainnav .menu a{border:0;border-bottom:3px solid transparent;padding:0 12px;min-height:52px;color:var(--ink);font-weight:500;font-size:.9375rem}
-.mainnav .menu a:hover{color:var(--acc)}
-.mainnav .menu a.on{color:var(--acc);border-left:0;border-bottom-color:var(--acc);box-shadow:none}
-.layout{display:block;max-width:1200px}
-aside{display:none}
-main{padding:8px 0 24px}
-html{scroll-padding-top:64px}
-section{padding:44px 0 48px;border-bottom:0}
-.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:.75rem;font-weight:700}
-h2{font-size:clamp(1.625rem,2.8vw,2.125rem);padding-bottom:12px;border-bottom:2px solid var(--line);margin-bottom:24px}
-.intro h2{border-bottom:0;padding-bottom:0;max-width:none;text-wrap:pretty}
-/* Título en una línea en ordenador. --fit = ancho del título en una línea ÷ tamaño de letra (Roboto 700) + 3 % de margen; recalcular si cambia el título */
-.trbrand{display:flex;align-items:center;gap:18px;margin-bottom:24px;padding-bottom:12px;border-bottom:2px solid var(--line)}.trbrand h2{margin:0;padding:0;border:0}.trlogo{flex:none;width:52px;height:52px;color:var(--ink)}@media(max-width:600px){.trlogo{width:40px;height:40px;margin-top:6px}.trbrand{gap:14px;align-items:flex-start}}
-.intro h2{--fit:28.45}.intro h2:lang(ca){--fit:25.37}.intro h2:lang(en){--fit:32.33}.intro h2:lang(pt){--fit:26.12}
-@supports (width:1cqi){@media screen and (min-width:960px){.intro{container-type:inline-size}.intro h2{font-size:clamp(1.75rem,100cqi / var(--fit) * var(--fs,1),2.75rem)}}}
-.card,.feat a.card,.press a,.media,.panel,.a11y,.stats,.seg,.tools input,.copy,.th,.proj .logo,.tog{border-radius:0!important}
-.seg button,.langs button{border-radius:0}
-.stats{border:0;background:transparent;gap:12px}
-.stats div{background:var(--panel);border-top:4px solid var(--acc)}
-.kw li{border-radius:0;background:var(--accbg);color:light-dark(#00579c,#9fd0ff)}
-.card{border-color:var(--line)}
-.feat a.card:hover{border-color:var(--acc);transform:none;box-shadow:0 4px 14px rgb(0 0 0/.08)}
-.press a,.media{border-left:4px solid var(--acc)}
-.panel{background:var(--panel)}
-.a11y{background:var(--panel)}
-.media a.btn,.cta a{border-radius:0;background:var(--ub)}
-.cta a,.media a.btn{color:#fff!important}
-.tog{border-radius:2px!important}
-.badge{border-radius:0}
-.cit{border-radius:0;color:light-dark(#00579c,#9fd0ff)}
-.tl li::before{border-radius:0}
-/* líneas con imagen */
-.cards{gap:20px}
-.card.line{padding:0;display:flex;flex-direction:column;overflow:hidden}
-.card.line figure{margin:0}
-.card.line img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
-.card.line figcaption{font-size:.71875rem;line-height:1.4;color:var(--soft);padding:6px 22px 0}
-.card.line figcaption a{color:var(--soft);text-decoration:underline;text-underline-offset:2px}
-.card.line .lb{padding:12px 22px 22px}
-footer{border-top:1px solid var(--line);margin-top:24px;padding-top:20px}
-@media(max-width:980px){.layout{grid-template-columns:none}main{padding-top:0}}
-@media(max-width:700px){
- .hero .wrap{grid-template-columns:minmax(0,1fr);text-align:left}
- .hero .photo{width:112px;height:112px;grid-row:auto}
- .ubtop .wrap{min-height:64px}
+.lit{max-width:900px;margin-inline:auto;text-align:center;font-size:clamp(1.75rem,4vw,2.875rem);font-weight:600;line-height:1.16;letter-spacing:-.028em;text-wrap:balance}
+.mo .lit span{color:light-dark(#85858a,#7c7c82);transition:color .45s}.mo .lit .on{color:var(--ink)}:root[data-hc] .lit span{color:var(--ink)!important}
+.mini,.mini:last-of-type{border:0}.mini>summary{display:inline-flex;justify-content:flex-start;gap:10px;min-height:44px;padding-block:8px;font-size:var(--m);font-weight:400;letter-spacing:-.011em;color:var(--acc)}.mini>summary:hover{text-decoration:underline;text-underline-offset:3px}.mini>div{padding:8px 0 0}
+.bio{margin-top:20px;text-align:center}.bio .prose{text-align:start;padding-top:24px}
+.strip{overflow:hidden}.strip>div{display:flex;width:max-content;will-change:transform}
+.words{margin-top:clamp(64px,8vw,104px);margin-bottom:-20px;font-size:clamp(2.5rem,7.6vw,6rem);font-weight:600;letter-spacing:-.045em;line-height:1.2;white-space:nowrap}.words>div{gap:.5em}.words>div:last-child{color:var(--soft);margin-left:-60vw}
+.pans{display:grid;gap:20px}#lines>.pan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px;align-items:center;padding:clamp(28px,5vw,56px);overflow:clip;min-height:440px}
+.pan:nth-child(even) .ptx{order:2}.pan h4{font-size:clamp(1.75rem,3.2vw,2.5rem);line-height:1.1;letter-spacing:-.03em}.pan h4+p{font-size:var(--l);line-height:1.4;margin-top:16px}.pan .lnk{flex-direction:row;flex-wrap:wrap;gap:0 24px;margin-top:0}.pan .mini p{color:var(--soft)}
+.fan{position:relative;height:320px}.fan a{position:absolute;left:50%;top:52px;width:clamp(104px,12.4vw,146px);margin-left:calc(clamp(104px,12.4vw,146px)/-2);transform-origin:50% 130%;will-change:transform}
+.cv img{display:block;width:100%;aspect-ratio:.72;object-fit:cover;object-position:top;border-radius:7px;background:#fff;box-shadow:0 10px 30px -8px rgb(0 0 0/.35),0 0 0 1px rgb(0 0 0/.08);transition:translate .3s}.cv:hover img{translate:0 -8px}
+.logos{margin-block:8px 36px}.logos>div{gap:18px;padding-block:10px 22px}.logos span{display:flex;align-items:center;justify-content:center;flex:none;height:clamp(98px,10.8vw,132px);aspect-ratio:var(--r,1.75);border-radius:22px;background:#fff;overflow:hidden;box-shadow:0 8px 22px -12px rgb(0 0 0/.25)}
+.logos img{max-width:72%;max-height:56%;width:auto;height:auto}.logos .f img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
+.pj{border:0!important}.rows>li:has(>.pj){display:block;padding-block:0}.pj>summary{display:grid;grid-template-columns:108px minmax(0,1fr) auto auto;gap:4px 20px;min-height:76px;font-size:var(--m)}.pj .y{font-weight:400;letter-spacing:0}.pj h4{font-size:var(--l);letter-spacing:-.018em}.pj .ip{font-size:var(--s);font-weight:500;color:var(--soft)}.pj>div{padding:0 0 24px 128px}.pj>div p{margin:0}
+.dark{overflow:hidden;padding-bottom:0}.dark .mini{margin-top:14px}.dark .mini>summary{color:#6cb8ff}.dark .mini p{color:#dcdce0!important}
+.rise{display:flex;justify-content:center;gap:clamp(8px,1.6vw,20px);height:clamp(150px,21vw,250px);margin-top:44px}.rise a{flex:none;width:clamp(96px,14vw,168px);will-change:transform}
+.wall{display:grid;gap:18px;margin-bottom:clamp(40px,6vw,72px)}.wall>div{gap:18px;padding-top:8px}.wall>div:last-child{margin-left:-560px}.wall a{flex:none;width:clamp(108px,13.6vw,168px)}.wall .cv img{box-shadow:none;border:1px solid var(--line)}
+.wall,.logos,.show{-webkit-mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent)}
+.show{margin-bottom:clamp(32px,5vw,56px)}.show>div{padding-block:16px 28px;gap:0}.show a{flex:none;width:clamp(230px,35vw,440px);will-change:transform,opacity}.show img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:24px;box-shadow:0 18px 40px -18px rgb(0 0 0/.4)}
+@media screen{
+.mo .rv{opacity:0;transform:translateY(44px);filter:blur(8px)}
+.mo .rv.in{opacity:1;transform:none;filter:none;transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),filter .9s}
+.mo .st{opacity:1;transform:none;filter:none}.mo .st>*{opacity:0}
+.mo .st.in>*{animation:up .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--n,0)*70ms)}
+.st>:nth-child(2){--n:1}.st>:nth-child(3){--n:2}.st>:nth-child(4){--n:3}.st>:nth-child(5){--n:4}.st>:nth-child(6){--n:5}
 }
-@media print{.mainnav,.ubtop .langs{display:none}.hero{background:none;color:#000}.hero .name,.hero .role,.hero .role b{color:#000}}
-.two.more{margin-top:36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-.tl li:not(:has(b)) span{display:block;padding-top:2px}
-.press a{overflow:hidden}
-.press .mi{display:block;position:relative;margin:-20px -22px 10px;aspect-ratio:16/9;overflow:hidden;background:var(--panel);border-bottom:1px solid var(--line)}
-.press .mi img{display:block;width:100%;height:100%;object-fit:cover}
-.press .mi.play::before{content:"";position:absolute;left:14px;bottom:14px;width:44px;height:44px;border-radius:50%;background:rgb(0 0 0/.66);box-shadow:0 0 0 2px rgb(255 255 255/.9)}
-.press .mi.play::after{content:"";position:absolute;left:31px;bottom:27px;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff}
-.press .mi.mph{display:flex;flex-direction:column;justify-content:flex-end;padding:18px 22px 20px;background:var(--accbg)}
-.press .mi.mph .q{font-family:var(--serif);font-size:5rem;line-height:.55;font-weight:700;color:var(--acc)}
-.press .mi.mph .o{font-family:var(--serif);font-size:1.5rem;font-weight:700;line-height:1.2;margin-top:18px;color:var(--ink)}
-@media print{.press .mi{display:none}}
-.introgrid{display:grid;gap:28px 56px;margin-top:32px;align-items:start}
-@media(min-width:960px){.introgrid{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
-.news{background:var(--panel);border-top:4px solid var(--acc);padding:18px 22px 6px}
-.news .sub{margin:0 0 2px}
-.news ul{list-style:none;margin:0;padding:0}
-.news li{padding:12px 0;border-top:1px solid var(--line)}
-.news li:first-child{border-top:0}
-.news time{display:block;font-size:.8125rem;font-weight:500;color:var(--soft);margin-bottom:3px}
-.news p{margin:0;font-size:.9375rem;line-height:1.5}
-.news a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:1px;text-underline-offset:3px}
-.news a:hover{text-decoration-thickness:2px}
-.acts{display:flex;flex-wrap:wrap;gap:2px 22px;margin-top:6px}
-.dis{display:inline-flex;align-items:center;gap:7px;min-height:28px;padding:0;border:0;background:none;color:var(--acc);font:500 .84375rem Roboto,sans-serif;cursor:pointer}
-.dis::before{content:"";border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent currentColor;transition:transform .15s}
-.dis[aria-expanded="true"]::before{transform:rotate(90deg)}
-.dis:hover{text-decoration:underline;text-underline-offset:3px}
-.dp{margin:6px 0 4px;padding:12px 14px;background:var(--panel);border-left:3px solid var(--acc);font-size:.84375rem}
-.dp .apa{margin:0 0 10px;line-height:1.5;color:var(--ink);overflow-wrap:anywhere}
-.dp .abt{margin:0;line-height:1.6;color:var(--ink);max-width:80ch;font-size:.875rem}
-.dp .ld{margin:0;color:var(--ink)}
-.dp .cbt,.dp .abl{display:flex;flex-wrap:wrap;gap:8px}
-.dp .abl{margin-top:10px}
-.dp button{font:inherit;font-weight:500;min-height:36px;padding:6px 14px;border:1px solid var(--acc);background:var(--bg);color:var(--acc);cursor:pointer}
-.dp button:hover{background:var(--accbg)}
-.dp .abl button{min-height:32px;padding:4px 10px}
-.dp .abl button[aria-pressed="true"]{background:var(--acc);color:var(--bg)}
-.dp pre{margin:10px 0 0;padding:10px 12px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.78125rem;background:var(--bg);border:1px solid var(--line)}
-.oa{display:inline-flex;align-items:center;gap:4px;margin-left:6px;padding:0 6px;border:1px solid currentColor;font-size:.75rem;font-weight:500;line-height:1.5;color:var(--oa);white-space:nowrap}
-.oa svg{flex:none}
-:root{--oa:light-dark(#9a4700,#ffb871)}
-.tools select,.pfil select{min-height:44px;max-width:100%;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:1rem Roboto,sans-serif}
-.pfil{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:0 0 4px}
-.pfil .count{margin:0}
-.proj li.empty{display:block;padding:14px 0;border-top:1px solid var(--line);color:var(--soft)}
-.proj li:target{background:var(--accbg);box-shadow:-12px 0 0 var(--accbg)}
-.lnk{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:12px;font-size:.875rem;font-weight:500}
-.lnk a{display:inline-flex;align-items:center;min-height:28px}
-.lnk a::after{content:"→";margin-left:6px}
-.cvrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:-6px 0 26px}
-.cvrow .count{margin:0}
-.supv{margin-top:40px;padding:22px 24px 24px;background:var(--panel);border-top:4px solid var(--acc)}
-.supv .sub{margin:0 0 8px}
-.supv .svp{max-width:75ch;color:var(--ink)}
-.svl{margin:14px 0 0;padding-left:1.4em;display:grid;gap:7px;max-width:80ch}
-.svc{margin-top:18px}
-@media (prefers-reduced-motion:reduce){.dis::before{transition:none}}
-@media print{.acts,.dp,.news,.cvrow,.lnk,.pfil,.tools select{display:none}}
+@keyframes up{from{opacity:0;transform:translateY(40px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@media(max-width:900px){#lines>.pan{grid-template-columns:minmax(0,1fr);padding:28px 24px 0;min-height:0}.pan:nth-child(even) .ptx{order:0}.fan{height:236px}.fan a{width:118px;margin-left:-59px;top:32px}}
+@media(max-width:760px){.pj>summary{grid-template-columns:minmax(0,1fr) auto;padding-block:16px}.pj .y{grid-column:1/-1}.pj .ip{grid-column:1;grid-row:3}.pj>div{padding-left:0}.dark{padding-bottom:0}}
+@media print{.strip,.fan,.rise{display:none!important}}
+@media(max-width:640px){.hero{padding-block:28px 56px}.photo{width:112px;height:112px;margin-bottom:20px}.role{font-size:var(--m);margin-top:12px}.phd{font-size:var(--s);gap:8px;margin-top:12px}.say{font-size:1.375rem;margin-top:22px}.go{margin-top:24px}.ids{margin-top:12px}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main" data-i="skip">Saltar al contenido</a>
-<header class="ubtop"><div class="wrap">
-  <a class="brand" href="#inicio"><span class="bn">Gustavo Herrera Urízar</span><span class="bs">Universitat de Barcelona</span></a>
-  <div class="langs" role="group" aria-label="Idioma" id="langs">
-    <button type="button" data-l="es" lang="es" aria-label="Castellano">ES</button>
-    <button type="button" data-l="ca" lang="ca" aria-label="Català">CA</button>
-    <button type="button" data-l="en" lang="en" aria-label="English">EN</button>
-    <button type="button" data-l="pt" lang="pt" aria-label="Português">PT</button>
-  </div>
+<header class="bar" id="bar"><div class="wrap">
+<a class="brand" href="#inicio">Gustavo Herrera Urízar</a>
+<nav id="nav" aria-label="Secciones"><ul class="menu" id="menu"><li><a href="#investigacion" data-i="n2"></a></li><li><a href="#publicaciones" data-i="n4"></a></li><li><a href="#divulgacion" data-i="n5"></a></li><li><a href="#trayectoria" data-i="n6"></a></li><li><a href="#contacto" data-i="n8"></a></li></ul></nav>
+<div class="langs" role="group" aria-label="Idioma" id="langs"><button type="button" data-l="es" lang="es" aria-label="ES, castellano">ES</button><button type="button" data-l="ca" lang="ca" aria-label="CA, català">CA</button><button type="button" data-l="en" lang="en" aria-label="EN, English">EN</button><button type="button" data-l="pt" lang="pt" aria-label="PT, português">PT</button></div>
 </div></header>
-<div class="hero" role="region" aria-labelledby="h-name"><div class="wrap">
-  <img class="photo" src="foto.jpg" width="238" height="238" alt="Retrato de Gustavo Herrera Urízar" id="photo">
-  <div class="who">
-    <h1 class="name" id="h-name">Gustavo Herrera Urízar</h1>
-    <p class="role"><b data-i="role">Profesor Lector</b><br><span data-i="dept">Departamento de Didáctica y Organización Educativa</span><br><span data-i="fac">Facultad de Educación · Universitat de Barcelona</span></p>
-  </div>
-  <ul class="ids" aria-label="Perfiles académicos" id="ids">
-    <li><a href="https://orcid.org/0000-0003-3546-8976"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#a6ce39"/><path d="M7.5 9.2v7.3M7.5 6.6v.4M10.4 8.6v8h2.6c2.6 0 4-1.8 4-4s-1.4-4-4-4z" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>ORCID</a></li>
-    <li><a href="https://scholar.google.com/citations?user=xE4OsAcAAAAJ"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 9l10-6 10 6-10 6z"/><path d="M6 11.5V16c3 2.5 9 2.5 12 0v-4.5"/></svg>Google Scholar</a></li>
-    <li><a href="https://www.researchgate.net/profile/Gustavo-Herrera-Urizar"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 16V8h3a2 2 0 010 4H8m3 0l3 4"/></svg>ResearchGate</a></li>
-    <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57552347900"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.6-1-1.7-1.5-3-1.5-1.7 0-3 .9-3 2.1 0 2.9 6 1.4 6 4.1 0 1.2-1.3 1.9-3 1.9-1.4 0-2.5-.5-3.1-1.5"/></svg>Scopus</a></li>
-    <li><a href="https://www.webofscience.com/wos/author/record/CTY-9634-2022"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>Web of Science</a></li>
-    <li><a href="https://dialnet.unirioja.es/servlet/autor?codigo=4613454"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 7.5v9h2.3c2.6 0 4.2-1.8 4.2-4.5s-1.6-4.5-4.2-4.5z"/></svg>Dialnet</a></li>
-    <li><a href="https://www.ub.edu/PortalRecercaUB/researchers/55468-es"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 20V10l8-6 8 6v10z"/><path d="M9 20v-6h6v6"/></svg>Portal de la Recerca UB</a></li>
-    <li><a href="https://www.linkedin.com/in/gustavo-herrera-ur%C3%ADzar-955b1b125"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5.5M8 7.9v.2M11.5 16.5V11m0 2.6c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6v2.9"/></svg>LinkedIn</a></li>
-  </ul>
-</div></div>
-<nav aria-label="Secciones" id="nav" class="mainnav"><div class="wrap"><ul class="menu" id="menu">
-    <li><a href="#inicio" data-i="n1">Inicio</a></li><li><a href="#investigacion" data-i="n2">Investigación</a></li><li><a href="#proyectos" data-i="n3">Proyectos</a></li>
-    <li><a href="#publicaciones" data-i="n4">Publicaciones</a></li><li><a href="#divulgacion" data-i="n5">Divulgación</a></li><li><a href="#trayectoria" data-i="n6">Trayectoria</a></li>
-    <li><a href="#transferencia" data-i="n7">Transferencia</a></li><li><a href="#contacto" data-i="n8">Contacto</a></li><li><a href="#accesibilidad" data-i="n9">Accesibilidad</a></li>
-  </ul></div></nav>
-<div class="layout">
-
 <main id="main" tabindex="-1">
-<section class="intro" id="inicio" aria-labelledby="h-inicio">
-  <p class="eyebrow" data-i="eb1">Tecnologías digitales en educación · Didáctica · Política educativa</p>
-  <h2 id="h-inicio" data-i="h1">Criterio pedagógico frente a la plataformización de la escuela</h2>
-  <p class="lead" data-i="lead"></p>
-  <dl class="stats" id="stats"></dl>
-  <div class="introgrid">
-    <div class="body"><p data-i="p1"></p><p data-i="p2"></p><p data-i="p3"></p></div>
-    <div class="news"><h3 class="sub" id="h-news" data-i="news">Novedades</h3><ul id="news" aria-labelledby="h-news"></ul></div>
-  </div>
-  <ul class="kw" id="kw" data-i-label="kwl"></ul>
-</section>
-
-<section id="investigacion" aria-labelledby="h-inv">
-  <p class="eyebrow" data-i="n2">Investigación</p>
-  <h2 id="h-inv" data-i="h2">Líneas de investigación</h2>
-  <div class="cards" id="lines"></div>
-</section>
-
-<section id="proyectos" aria-labelledby="h-proj">
-  <p class="eyebrow" data-i="n3">Proyectos</p>
-  <h2 id="h-proj" data-i="h3">Proyectos de investigación y transferencia</h2>
-  <div class="pfil"><label for="lj" class="sr" data-i="lnl">Línea de investigación</label><select id="lj"></select><p class="count" id="pj-st" role="status" aria-live="polite"></p></div>
-  <h3 class="sub" data-i="now">En curso</h3>
-  <ul class="proj" id="proj-now"></ul>
-  <h3 class="sub" data-i="past">Anteriores</h3>
-  <ul class="proj" id="proj-past"></ul>
-</section>
-
-<section id="publicaciones" aria-labelledby="h-pub">
-  <p class="eyebrow" data-i="eb4">Producción científica</p>
-  <h2 id="h-pub" data-i="n4">Publicaciones</h2>
-  <h3 class="sub" data-i="feat">Destacadas</h3>
-  <ul class="feat" id="feat"></ul>
-  <h3 class="sub" data-i="all">Listado completo</h3>
-  <div class="tools">
-    <div class="seg" role="group" id="seg"></div>
-    <label for="lp" class="sr" data-i="lnl">Línea de investigación</label><select id="lp"></select>
-    <label for="q" class="sr" data-i="search">Buscar publicaciones</label><input id="q" type="search" autocomplete="off">
-  </div>
-  <p class="count" id="count" role="status" aria-live="polite"></p>
-  <div id="pubs"></div>
-  <p class="sr" id="cite-st" role="status" aria-live="polite"></p>
-  <p class="count" style="margin-top:18px" data-i="src"></p>
-</section>
-
-<section id="divulgacion" aria-labelledby="h-div">
-  <p class="eyebrow" data-i="n5">Divulgación</p>
-  <h2 id="h-div" data-i="h5">Divulgación y medios</h2>
-  <ul class="press" id="press"></ul>
-  <p class="count" style="margin-top:18px" data-i="msrc"></p>
-</section>
-
-<section id="trayectoria" aria-labelledby="h-tra">
-  <p class="eyebrow" data-i="n6">Trayectoria</p>
-  <h2 id="h-tra" data-i="h6">Cargos y formación</h2>
-  <p class="cta cvrow" id="cvrow" hidden><a id="cvdl" href="#" target="_blank" rel="noopener" data-i="cvb">Descargar CV abreviado (PDF)</a><span class="count" id="cv-st" role="status" aria-live="polite"></span></p>
-  <div class="two">
-    <div><h3 class="sub" data-i="pos">Cargos</h3><ul class="tl" id="tl-pos"></ul></div>
-    <div><h3 class="sub" data-i="edu">Formación</h3><ul class="tl" id="tl-edu"></ul></div>
-  </div>
-  <div class="two more">
-    <div><h3 class="sub" data-i="est">Estancias de investigación</h3><ul class="tl" id="tl-est"></ul></div>
-    <div><h3 class="sub" data-i="doc">Docencia</h3><ul class="tl" id="tl-doc"></ul></div>
-    <div><h3 class="sub" data-i="mer">Reconocimientos, grupos y otros méritos</h3><ul class="tl" id="tl-mer"></ul></div>
-  </div>
-  <div class="supv" id="direccion">
-    <h3 class="sub" data-i="svh">Dirección de TFG, TFM y tesis</h3>
-    <p class="svp" data-i="svp"></p>
-    <ol class="svl" id="svl"></ol>
-    <p class="cta svc"><a href="#contacto" data-i="svc">Escríbeme con tu propuesta</a></p>
-  </div>
-</section>
-
-<section id="transferencia" aria-labelledby="h-tr">
-  <p class="eyebrow" data-i="n7">Transferencia</p>
-  <div class="trbrand"><svg class="trlogo" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false"><path d="M20 45V3h25v42" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="miter"/><rect x="3" y="36" width="9" height="9" fill="var(--acc)"/></svg>
-  <h2 id="h-tr" data-i="h7">Antes de digitalizar: asesoría pedagógica para escuelas e instituciones</h2></div>
-  <div class="panel">
-    <div><p data-i="t1"></p><p data-i="t2"></p></div>
-    <div class="cta"><a href="#contacto" data-i="cta">Proponer una conversación</a></div>
-  </div>
-</section>
-
-<section id="contacto" aria-labelledby="h-con">
-  <p class="eyebrow" data-i="eb8">Escríbeme</p>
-  <h2 id="h-con" data-i="n8">Contacto</h2>
-  <div class="contact"><a class="mail" href="mailto:gustavo.herrera@ub.edu">gustavo.herrera@ub.edu</a><span><button class="copy" id="copy" type="button" data-i="copy">Copiar correo</button><span class="status" id="status" role="status" aria-live="polite"></span></span></div>
-  <p class="addr" data-i="addr"></p>
-</section>
-
-<section id="accesibilidad" aria-labelledby="h-acc">
-  <p class="eyebrow" data-i="eb9">Para todas las personas</p>
-  <h2 id="h-acc" data-i="n9">Accesibilidad</h2>
-  <div class="a11y" role="group" aria-labelledby="h-acc">
-    <div class="ctl"><span id="fs-l" data-i="fs">Tamaño del texto</span>
-      <div class="seg" role="group" aria-labelledby="fs-l">
-        <button type="button" id="fs-" data-i-aria="fsdown">A−</button>
-        <button type="button" id="fs0" data-i="reset">100 %</button>
-        <button type="button" id="fs+" data-i-aria="fsup">A+</button>
-      </div></div>
-    <div class="ctl"><button type="button" class="tog" id="hc" aria-pressed="false"><span class="sw" aria-hidden="true"></span><span data-i="hc">Alto contraste</span></button></div>
-    <div class="ctl"><button type="button" class="tog" id="ul" aria-pressed="false"><span class="sw" aria-hidden="true"></span><span data-i="ul">Subrayar enlaces</span></button></div>
-    <p class="count" id="a11y-st" role="status" aria-live="polite"></p>
-  </div>
-  <div class="body" style="margin-top:22px"><p data-i="decl"></p></div>
-</section>
-<footer>© 2026 Gustavo Herrera Urízar</footer>
-</main>
+<div class="hero" id="inicio">
+<img class="photo" src="foto.jpg" width="238" height="238" alt="Retrato de Gustavo Herrera Urízar" id="photo">
+<h1 id="h-name">Gustavo Herrera Urízar</h1>
+<p class="role"><span data-i="role">Profesor del Departamento de Didáctica y Organización Educativa</span><br><span data-i="fac">Facultad de Educación · Universitat de Barcelona</span></p>
+<ul class="phd"><li data-i="phd1">Doctor en Filosofía Contemporánea y Estudios Clásicos, Universitat de Barcelona</li><li data-i="phd2">Doctor en Políticas y Gestión Educativa, Universidad de Playa Ancha (Chile)</li></ul>
+<p class="say" data-i="h1">Criterio pedagógico frente a la plataformización de la escuela</p>
+<div class="go"><a class="btn k" href="#publicaciones" data-i="n4">Publicaciones</a><a class="btn" id="cvdl" href="#" target="_blank" rel="noopener" data-i="cvs">CV en PDF</a></div>
+<p class="note" id="cv-st" role="status" aria-live="polite"></p>
+<ul class="ids" id="ids"><li><a href="https://orcid.org/0000-0003-3546-8976">ORCID</a></li><li><a href="https://scholar.google.com/citations?user=xE4OsAcAAAAJ">Google Scholar</a></li><li><a href="https://www.ub.edu/PortalRecercaUB/researchers/55468-es">Portal de la Recerca UB</a></li></ul>
 </div>
+
+<section id="perfil" aria-labelledby="h-per"><div class="c"><h2 id="h-per" data-i="about"></h2>
+<p class="lit" id="lit" data-i="lead"></p><details class="mini bio"><summary><span data-i="bio"></span></summary><div class="prose"><p data-i="p1"></p><p data-i="p2"></p><p data-i="p3"></p></div></details>
+<dl class="stats" id="stats"></dl><p class="sr" id="kw"></p></div>
+<div class="strip words" id="words" aria-hidden="true"><div></div><div></div></div></section>
+
+<section id="novedades" aria-labelledby="h-news"><div class="c"><h2 id="h-news" data-i="news"></h2>
+<ul class="grid" id="news"></ul><p class="ctr"><button type="button" class="tog" id="news-b" aria-expanded="false" aria-controls="news"></button></p></div></section>
+
+<section id="investigacion" aria-labelledby="h-inv"><div class="c"><h2 id="h-inv" data-i="n2"></h2>
+<h3 class="sr" data-i="h2"></h3><ul class="pans" id="lines"></ul>
+<h3 class="big" id="proyectos" tabindex="-1" data-i="n3"></h3></div>
+<div class="strip logos" id="logos" aria-hidden="true"><div></div></div>
+<div class="c"><div class="pfil"><label for="lj" class="sr" data-i="lnl"></label><select id="lj"></select><p class="note" id="pj-st" role="status" aria-live="polite"></p></div>
+<ul class="rows list" id="proj-now"></ul>
+<details id="past"><summary><span id="past-l"></span></summary><div><ul class="rows" id="proj-past"></ul></div></details>
+<div class="dark" id="transferencia"><h3 data-i="n7"></h3><p class="lead" data-i="h7"></p><a class="btn k" href="#contacto" data-i="cta"></a><details class="mini"><summary><span data-i="rm"></span></summary><div><p data-i="t1"></p><p data-i="t2"></p></div></details><div class="rise" id="rise" aria-hidden="true"></div></div>
+</div></section>
+
+<section id="publicaciones" aria-labelledby="h-pub"><div class="c"><h2 id="h-pub" data-i="n4"></h2>
+</div><div class="strip wall" id="wall" aria-hidden="true"><div></div><div></div></div><div class="c">
+<h3 class="sr" data-i="feat"></h3><ul class="feat" id="feat"></ul>
+<p class="ctr"><button type="button" class="tog" id="all-b" aria-expanded="false" aria-controls="all"></button></p>
+<div id="all" hidden><h3 class="sr" data-i="all"></h3>
+<div class="tools"><div class="seg" role="group" id="seg"></div><label for="lp" class="sr" data-i="lnl"></label><select id="lp"></select><label for="q" class="sr" data-i="search"></label><input id="q" type="search" autocomplete="off"></div>
+<p class="note" id="count" role="status" aria-live="polite"></p><div id="pubs"></div><p class="sr" id="cite-st" role="status" aria-live="polite"></p></div>
+<p class="note ctr" style="margin-top:28px" data-i="src"></p></div></section>
+
+<section id="divulgacion" aria-labelledby="h-div"><div class="c"><h2 id="h-div" data-i="n5"></h2>
+</div><div class="strip show" id="show" aria-hidden="true"><div></div></div><div class="c">
+<ul class="rows list" id="press"></ul><p class="ctr"><button type="button" class="tog" id="press-b" aria-expanded="false" aria-controls="press"></button></p><p class="note ctr" style="margin-top:28px" data-i="msrc"></p></div></section>
+
+<section id="trayectoria" aria-labelledby="h-tra"><div class="c"><h2 id="h-tra" data-i="n6"></h2>
+<h3 class="sr" data-i="pos"></h3><ul class="rows list" id="tl-pos"></ul>
+<div class="acc list"><details><summary><span data-i="posp"></span></summary><div><ul class="rows" id="tl-posp"></ul></div></details>
+<details><summary><span data-i="edu"></span></summary><div><ul class="rows" id="tl-edu"></ul></div></details>
+<details><summary><span data-i="est"></span></summary><div><ul class="rows" id="tl-est"></ul></div></details>
+<details><summary><span data-i="doc"></span></summary><div><ul class="rows" id="tl-doc"></ul></div></details>
+<details><summary><span data-i="mer"></span></summary><div><ul class="rows" id="tl-mer"></ul></div></details>
+<details id="direccion"><summary><span data-i="svh"></span></summary><div><p data-i="svp"></p><ul class="svl" id="svl"></ul><p style="margin-top:20px"><a href="#contacto" data-i="svc"></a></p></div></details></div></div></section>
+
+<section id="contacto" aria-labelledby="h-con"><div class="c"><h2 id="h-con" data-i="n8"></h2>
+<a class="mail" href="mailto:gustavo.herrera@ub.edu">gustavo.herrera@ub.edu</a>
+<p><button class="btn" id="copy" type="button" data-i="copy"></button></p><p class="note" id="status" role="status" aria-live="polite"></p>
+<p class="addr" data-i="addr"></p><ul class="ids" id="ids2"><li><a href="https://orcid.org/0000-0003-3546-8976">ORCID</a></li><li><a href="https://scholar.google.com/citations?user=xE4OsAcAAAAJ">Google Scholar</a></li><li><a href="https://www.ub.edu/PortalRecercaUB/researchers/55468-es">Portal de la Recerca UB</a></li><li><a href="https://www.scopus.com/authid/detail.uri?authorId=57552347900">Scopus</a></li><li><a href="https://www.webofscience.com/wos/author/record/CTY-9634-2022">Web of Science</a></li><li><a href="https://dialnet.unirioja.es/servlet/autor?codigo=4613454">Dialnet</a></li><li><a href="https://www.researchgate.net/profile/Gustavo-Herrera-Urizar">ResearchGate</a></li><li><a href="https://www.linkedin.com/in/gustavo-herrera-ur%C3%ADzar-955b1b125">LinkedIn</a></li></ul></div></section>
+</main>
+<footer><div class="wrap"><details id="accesibilidad"><summary><span data-i="n9"></span></summary><div>
+<div class="a11y" role="group" id="a11yg"><div class="ctl"><span id="fs-l" data-i="fs"></span><div role="group" aria-labelledby="fs-l"><button type="button" id="fs-" data-i-aria="fsdown">A−</button><button type="button" id="fs0">100 %</button><button type="button" id="fs+" data-i-aria="fsup">A+</button></div></div>
+<button type="button" id="hc" aria-pressed="false"><span class="sw" aria-hidden="true"></span><span data-i="hc"></span></button><button type="button" id="ul" aria-pressed="false"><span class="sw" aria-hidden="true"></span><span data-i="ul"></span></button>
+<button type="button" id="mv" aria-pressed="false"><span class="sw" aria-hidden="true"></span><span data-i="mov"></span></button>
+<p class="note" id="a11y-st" role="status" aria-live="polite"></p></div><div class="prose note"><p data-i="decl"></p></div></div></details>
+<p class="note" id="copyr"></p></div></footer>
 
 <script>
 {
@@ -558,7 +314,9 @@ langs:[`Idioma`,`Idioma`,`Language`,`Idioma`],
 ids:[`Perfiles académicos`,`Perfils acadèmics`,`Academic profiles`,`Perfis acadêmicos`],
 nav:[`Secciones`,`Seccions`,`Sections`,`Seções`],
 alt:[`Retrato de Gustavo Herrera Urízar`,`Retrat de Gustavo Herrera Urízar`,`Portrait of Gustavo Herrera Urízar`,`Retrato de Gustavo Herrera Urízar`],
-role:[`Profesor Lector`,`Professor Lector`,`Tenure-track Lecturer (Profesor Lector)`,`Professor Lector`],
+role:[`Profesor del Departamento de Didáctica y Organización Educativa`,`Professor del Departament de Didàctica i Organització Educativa`,`Lecturer, Department of Didactics and Educational Organisation`,`Professor do Departamento de Didática e Organização Educacional`],
+phd1:[`Doctor en Filosofía Contemporánea y Estudios Clásicos, Universitat de Barcelona`,`Doctor en Filosofia Contemporània i Estudis Clàssics, Universitat de Barcelona`,`PhD in Contemporary Philosophy and Classical Studies, University of Barcelona`,`Doutor em Filosofia Contemporânea e Estudos Clássicos, Universidade de Barcelona`],
+phd2:[`Doctor en Políticas y Gestión Educativa, Universidad de Playa Ancha (Chile)`,`Doctor en Polítiques i Gestió Educativa, Universidad de Playa Ancha (Xile)`,`PhD in Educational Policy and Management, Universidad de Playa Ancha (Chile)`,`Doutor em Políticas e Gestão Educacional, Universidad de Playa Ancha (Chile)`],
 dept:[`Departamento de Didáctica y Organización Educativa`,`Departament de Didàctica i Organització Educativa`,`Department of Didactics and Educational Organisation`,`Departamento de Didática e Organização Educacional`],
 fac:[`Facultad de Educación · Universitat de Barcelona`,`Facultat d'Educació · Universitat de Barcelona`,`Faculty of Education · University of Barcelona`,`Faculdade de Educação · Universidade de Barcelona`],
 n1:[`Inicio`,`Inici`,`Home`,`Início`],n2:[`Investigación`,`Recerca`,`Research`,`Pesquisa`],n3:[`Proyectos`,`Projectes`,`Projects`,`Projetos`],
@@ -620,7 +378,7 @@ pod:[`pódcast`,`pòdcast`,`podcast`,`podcast`],with:[`con`,`amb`,`with`,`com`],
 h6:[`Trayectoria académica`,`Trajectòria acadèmica`,`Academic career`,`Trajetória acadêmica`],
 est:[`Estancias de investigación`,`Estades de recerca`,`Research stays`,`Estágios de pesquisa`],doc:[`Docencia`,`Docència`,`Teaching`,`Docência`],mer:[`Reconocimientos, grupos y otros méritos`,`Reconeixements, grups i altres mèrits`,`Awards, groups and other merits`,`Reconhecimentos, grupos e outros méritos`],
 vid:[`vídeo`,`vídeo`,`video`,`vídeo`],carta:[`carta al director`,`carta al director`,`letter to the editor`,`carta ao editor`],
-mdesc:[`Gustavo Herrera Urízar, profesor lector de la Facultad de Educación de la Universitat de Barcelona. Investiga la plataformización de la escuela, la alfabetización digital crítica y la inteligencia artificial en educación.`,`Gustavo Herrera Urízar, professor lector de la Facultat d'Educació de la Universitat de Barcelona. Investiga la plataformització de l'escola, l'alfabetització digital crítica i la intel·ligència artificial en educació.`,`Gustavo Herrera Urízar, tenure-track lecturer at the Faculty of Education, University of Barcelona. Research on the platformisation of schooling, critical digital literacy and artificial intelligence in education.`,`Gustavo Herrera Urízar, professor lector da Faculdade de Educação da Universidade de Barcelona. Pesquisa a plataformização da escola, o letramento digital crítico e a inteligência artificial na educação.`],
+mdesc:[`Gustavo Herrera Urízar, profesor de la Facultad de Educación de la Universitat de Barcelona. Investiga la plataformización de la escuela, la alfabetización digital crítica y la inteligencia artificial en educación.`,`Gustavo Herrera Urízar, professor de la Facultat d'Educació de la Universitat de Barcelona. Investiga la plataformització de l'escola, l'alfabetització digital crítica i la intel·ligència artificial en educació.`,`Gustavo Herrera Urízar, lecturer at the Faculty of Education, University of Barcelona. Research on the platformisation of schooling, critical digital literacy and artificial intelligence in education.`,`Gustavo Herrera Urízar, professor da Faculdade de Educação da Universidade de Barcelona. Pesquisa a plataformização da escola, o letramento digital crítico e a inteligência artificial na educação.`],
 news:[`Novedades`,`Novetats`,`News`,`Novidades`],
 cite:[`Citar`,`Citar`,`Cite`,`Citar`],
 capa:[`Copiar APA`,`Copiar APA`,`Copy APA`,`Copiar APA`],
@@ -671,15 +429,26 @@ decl:[`Este sitio se ha diseñado siguiendo las pautas WCAG 2.2 de nivel AA: se 
 `Aquest lloc s'ha dissenyat seguint les pautes WCAG 2.2 de nivell AA: es pot recórrer sencer amb el teclat, el focus és sempre visible, els encapçalaments segueixen una estructura ordenada, les imatges tenen text alternatiu, el contrast és suficient en mode clar i fosc, el text es pot ampliar sense perdre contingut i es respecta la preferència de reduir el moviment. Les preferències d'idioma, mida, contrast i subratllat es desen en aquest navegador. Si hi trobes alguna barrera, escriu-me a <a href="mailto:gustavo.herrera@ub.edu">gustavo.herrera@ub.edu</a>.`,
 `This site was designed following the WCAG 2.2 Level AA guidelines: it can be used entirely with a keyboard, focus is always visible, headings follow an ordered structure, images have alternative text, contrast is sufficient in light and dark mode, text can be enlarged without loss of content, and the reduced-motion preference is respected. Your language, text size, contrast and underlining choices are saved in this browser. If you find any barrier, please write to <a href="mailto:gustavo.herrera@ub.edu">gustavo.herrera@ub.edu</a>.`,
 `Este site foi projetado seguindo as diretrizes WCAG 2.2 de nível AA: pode ser percorrido inteiramente pelo teclado, o foco é sempre visível, os títulos seguem uma estrutura ordenada, as imagens têm texto alternativo, o contraste é suficiente nos modos claro e escuro, o texto pode ser ampliado sem perda de conteúdo e a preferência por movimento reduzido é respeitada. As preferências de idioma, tamanho, contraste e sublinhado ficam salvas neste navegador. Se encontrar alguma barreira, escreva para <a href="mailto:gustavo.herrera@ub.edu">gustavo.herrera@ub.edu</a>.`],
+mov:[`Reducir movimiento`,`Redueix el moviment`,`Reduce motion`,`Reduzir movimento`],
+bio:[`Leer la biografía`,`Llegeix la biografia`,`Read the biography`,`Ler a biografia`],
+rm:[`Leer más`,`Llegeix-ne més`,`Read more`,`Ler mais`],
+posp:[`Cargos anteriores`,`Càrrecs anteriors`,`Previous positions`,`Cargos anteriores`],
+lsh:[[`Qué hacen las plataformas comerciales y los datos con la escuela pública y los derechos de la infancia.`,`Cómo la IA generativa afecta al profesorado y qué criterios pedagógicos orientan su uso.`,`Medición de la calidad, rendición de cuentas y derecho a la educación.`],[`Què fan les plataformes comercials i les dades amb l’escola pública i els drets de la infància.`,`Com la IA generativa afecta el professorat i quins criteris pedagògics n’orienten l’ús.`,`Mesura de la qualitat, rendició de comptes i dret a l’educació.`],[`What commercial platforms and data do to public schooling and children’s rights.`,`How generative AI affects teachers and which pedagogical criteria guide its use.`,`Quality measurement, accountability and the right to education.`],[`O que as plataformas comerciais e os dados fazem com a escola pública e os direitos da infância.`,`Como a IA generativa afeta os professores e que critérios pedagógicos orientam seu uso.`,`Medição da qualidade, prestação de contas e direito à educação.`]],
+about:[`Perfil`,`Perfil`,`Profile`,`Perfil`],
+cvs:[`CV en PDF`,`CV en PDF`,`CV (PDF)`,`CV em PDF`],
+nmore:[`Ver todas las novedades`,`Veure totes les novetats`,`Show all news`,`Ver todas as novidades`],
+pmore:[`Ver las @ publicaciones`,`Veure les @ publicacions`,`Show all @ publications`,`Ver as @ publicações`],
+mmore:[`Ver las @ piezas de divulgación`,`Veure les @ peces de divulgació`,`Show all @ outreach pieces`,`Ver as @ peças de divulgação`],
+less:[`Ver menos`,`Veure'n menys`,`Show less`,`Ver menos`],
 actual:[`actual`,`actual`,`present`,`atual`]
 };
 // proyectos: [años, título, ip, en curso, [descripción es,ca,en,pt], rol]
 const EU=[`Proyecto europeo.`,`Projecte europeu.`,`European project.`,`Projeto europeu.`];
 const IMG={"¿Interés comercial o pedagógico? Las pla":32,"Edutropia in the postdigital condition: ":0,"Critical digital literacy to confront (n":1,"Tecnologías digitales y subjetividades d":4,"Las opiniones de directivos de estableci":6,"Entre la valoración y la resistencia: si":8,"Educación social frente al mito del méri":11,"Estudios críticos sobre educación y tecn":19,"La digitalización en la educación: tensi":20,"Subjetividad e identidad docente en la e":21,"Formación digital del profesorado en Cat":22,"Evaluación formativa con TIC en Filosofí":23,"Desafíos en la articulación entre el cur":24,"Transformación digital en la articulació":27,"Potencialidades y desafíos del uso de pl":33,"¿A quién educan las plataformas digitale":34,"Evaluación formativa, uso de las TIC y a":35,"Corporaciones tecnológicas, plataformas ":40,"Tensiones en los discursos de las escuel":42,"La labor docente de las profesoras de ed":43,"Motricidad humana y colonialidad. Anális":44,"Universidad y emancipación en tiempos de":56,"Escribo tu nombre desde la filosofía: de":62,"Informe 1. Análisis del marco normativo ":"c-informe1.jpg","Tarjetas familiares conversacionales de ":"c-cards-es.jpg","Targetes familiars conversacionals de Pl":"c-cards-ca.jpg","PlatFAMs Conversational Family Cards: Le":"c-cards-en.jpg","Trazo: revisión de señales de estilo de ":"c-trazo.jpg","Hablemos: aplicación web de cartas conve":"c-hablemos-app.jpg","Sessions ADC-PAU: aplicació web per a qu":"c-sessions.jpg","Plataformes digitals BigTech del sistema":"c-affac.jpg","¿Hacia dónde va la escuela? Resignificar":"c-psico2021.jpg","Epílogo. Hacia una educación de la resis":"c-boaventura.jpg","Use of mobile phones in classrooms and d":"c-edusci.jpg","Las tecnologías digitales en la educació":"c-tesis.jpg","Aprendizajes y mediaciones en el uso de ":"c-der.jpg","Portafolio digital docente: del tabú a l":"c-cuadernos572.jpg","Neurodidáctica y tecnologías digitales c":"c-ockham.jpg","La influencia de los mitos tecnológicos ":"c-aula-abierta.jpg","Emotional well-being and academic life b":"c-youth.jpg","Didàctica crítica digital: plataformes, ":"c-rcp.jpg","Informe de sistematización: talleres de ":"c-sistematizacion.jpg","Parlem-ne en família de les plataformes ":"c-guia-ca.jpg","Hablemos en familia de las plataformas d":"c-guia-es.jpg","La vida familiar con plataformas digital":"c-informe-final.jpg","La plataformización de la vida familiar.":"c-informe-breve.jpg","Jóvenes y teléfonos móviles en las aulas":"c-jovenes-moviles.jpg","Móviles en el aula: desafíos pedagógicos":"c-jovenes-moviles.jpg","El uso del móvil en educación secundaria":"c-jovenes-moviles.jpg","BigTech digital capitalism and its impli":"c-izq-monopres.jpg","El cuerpo disciplinado y el ocaso de la ":"c-sincronia.jpg","La evaluación del conocimiento y su repe":"c-limite.jpg","Epílogo. Construyendo justicia y soberan":"c-plataformas-corp.jpg","¿Qué significa poseer derechos vinculado":"c-plataformas-corp.jpg","El repte del mòbil a secundària: tendènc":"c-educacio2024.jpg","Caso «Rap y Glosa». Promover el cambio s":"c-propuestas-cambio.jpg","Inclusión digital y transformación pedag":"c-desafios-emtp.jpg","Pódcast educativo como dispositivo didác":"c-tecnologia-aprendizaje.jpg","Uso de móviles en las aulas de los centr":"c-jute23.jpg","Plataformas digitales y BigTech en el si":"c-jute23.jpg","Plataformas digitales y datificación en ":"c-jute23.jpg","Pasantías y capacitaciones docentes en l":"c-jute23.jpg","Mito de la emancipación. ¿Es la tecnolog":"c-mitos-edtech.jpg","¿Revolución educativa o espejismo neolib":"c-ideas-argumentos.jpg","Los dispositivos neoliberales y sus resistencias en la universidad del siglo XXI":"c-ideas-universidad.jpg","Narrativas sobre la tecnología en la edu":"c-ciides25.jpg"};
-const LOGO={"SCU4Change · Educational roadmap for transformative agency – connecting School, Community and University for social change":["l-scu4change.jpg",336,150,1],"ADC-PAU · Alfabetització Digital Crítica per a la Pau": ["l-adcpau.png", 452, 120], "CRITERIA": ["l-criteria.png", 126, 120], "AI-Driven Educators Academy": ["l-aidea.png", 240, 144], "Anchoring Ethical Technology (AI and data) Usage in the Educational Practice": ["l-ethtech.png", 360, 57], "Plataformas digitales y datificación en la educación primaria en España: la protección de la infancia en un contexto de digitalización educativa": ["l-digiproted.jpg", 173, 150, 1], "Platforming Families: tracing digital transformations in everyday life across generations": ["l-platfams.png", 240, 177], "Plataformes digitals i datificació de l'educació: usos, efectes i alternatives cap a la sobirania digital": ["l-alt4edu.png", 386, 60], "Corporacions tecnològiques, plataformes educatives digitals i garantia dels drets de la infància amb enfocament de gènere": ["l-eddit.jpg", 335, 150, 1], "Jóvenes y móviles en el aula: discursos y dinámicas de prohibición, promoción e indeterminación": ["l-usmov.jpg", 320, 150, 1]};
-const thumb=(p,h)=>{const n=(p.t in IMG)?IMG[p.t]:IMG[p.t.slice(0,40)];if(n!==undefined)p.im=typeof n==='string'?'cov/'+n:'cov/p'+n+'.jpg';const box=p.im?'<img src="'+p.im+'" alt="" width="260" height="347" loading="lazy" decoding="async">':'<span class="ph ph-'+(p.k||'art')+'"><span>'+(p.k?t('K')[p.k]:['Artículo','Article','Article','Artigo'][LS.indexOf(L)])+'</span><i></i><i></i><i></i><i></i></span>';return h?'<a class="th" href="'+esc(h)+'" tabindex="-1" aria-hidden="true">'+box+'</a>':'<span class="th" aria-hidden="true">'+box+'</span>'};
-const LI=[0,3,5];
-const LIMG=[["chaddavis.photography", "https://commons.wikimedia.org/w/index.php?curid=84181144", "by", "2.0", "https://creativecommons.org/licenses/by/2.0/"], ["pabak sarkar", "https://www.flickr.com/photos/122393034@N04/13677439224", "by", "2.0", "https://creativecommons.org/licenses/by/2.0/"], ["Sergei Magel/HNF", "https://commons.wikimedia.org/w/index.php?curid=117962488", "by-sa", "4.0", "https://creativecommons.org/licenses/by-sa/4.0/"], ["mikecogh", "https://www.flickr.com/photos/89165847@N00/7691519996", "by-sa", "2.0", "https://creativecommons.org/licenses/by-sa/2.0/"], ["Elhegamohamed", "https://commons.wikimedia.org/w/index.php?curid=56038108", "by-sa", "4.0", "https://creativecommons.org/licenses/by-sa/4.0/"], ["Alison wood", "https://commons.wikimedia.org/w/index.php?curid=31443109", "by", "3.0", "https://creativecommons.org/licenses/by/3.0/"]];
+
+const thumb=(p,h)=>{const n=(p.t in IMG)?IMG[p.t]:IMG[p.t.slice(0,40)];if(n!==undefined)p.im=typeof n==='string'?'cov/'+n:'cov/p'+n+'.jpg';const box=p.im?'<img src="'+p.im+'" alt="" width="260" height="347" loading="lazy" decoding="async">':'<span class="ph"><i></i><i></i><i></i><i></i></span>';return '<span class="th" aria-hidden="true">'+box+'</span>'};
+
+
 const PROJ=[
 [`2026 – 2027`,`ADC-PAU · Alfabetització Digital Crítica per a la Pau`,1,1,[`Diseño y validación de un marco pedagógico anti-(neo)fascista con jóvenes en Cataluña. Institut Català Internacional per la Pau, ayudas a trabajos de investigación en el ámbito de la paz (ICI04426000003). IP: G. Herrera-Urízar; co-IP: C. Rodríguez-Silva y M. Manzano Moliner.`,`Disseny i validació d'un marc pedagògic anti-(neo)feixista amb joves a Catalunya. Institut Català Internacional per la Pau, ajuts a treballs de recerca en l'àmbit de la pau (ICI04426000003). IP: G. Herrera-Urízar; co-IP: C. Rodríguez-Silva i M. Manzano Moliner.`,`Design and validation of an anti-(neo)fascist pedagogical framework with young people in Catalonia. Catalan International Institute for Peace, grants for research on peace (ICI04426000003). PI: G. Herrera-Urízar; co-PIs: C. Rodríguez-Silva and M. Manzano Moliner.`,`Desenho e validação de um referencial pedagógico anti-(neo)fascista com jovens na Catalunha. Institut Català Internacional per la Pau, auxílios a trabalhos de pesquisa no âmbito da paz (ICI04426000003). Coordenação: G. Herrera-Urízar; cocoordenação: C. Rodríguez-Silva e M. Manzano Moliner.`]],
 [`2026 –`,`CRITERIA`,1,1,[`Trazabilidad y criterio profesional en el uso de la IA generativa en el portafolio docente digital. Proyecto competitivo de la Universitat de Barcelona (REDICE-26). IP: G. Herrera-Urízar.`,`Traçabilitat i criteri professional en l'ús de la intel·ligència artificial generativa al portafoli docent digital. Projecte competitiu de la Universitat de Barcelona (REDICE-26). IP: G. Herrera-Urízar.`,`Traceability and professional judgement in the use of generative AI in the digital teaching portfolio. Competitive project, University of Barcelona (REDICE-26). PI: G. Herrera-Urízar.`,`Rastreabilidade e critério profissional no uso da IA generativa no portfólio docente digital. Projeto competitivo da Universidade de Barcelona (REDICE-26). Coordenação: G. Herrera-Urízar.`]],
@@ -765,9 +534,9 @@ const M=[
 {s:`El Diario de la Educación`,d:`2025-10-30`,t:`Educar en tiempos digitales no es apagar los móviles, sino encender el pensamiento`,w:`C. Alonso-Cano`,u:`https://eldiariodelaeducacion.com/2025/10/30/educar-en-tiempos-digitales-no-es-apagar-los-moviles-sino-en-encender-el-pensamiento/`,i:`med/eldiario-2025.jpg`}
 ];
 const P=[
-{h:1,y:2026,t:'Edutropia in the postdigital condition: A normative reconfiguration of digital didactics beyond neoliberal rationalities',j:'Educational Philosophy and Theory, 1-14',a:'G. Herrera-Urízar',d:'10.1080/00131857.2026.2736775',l:'2',r:1},
+{h:1,y:2027,t:'Edutropia in the postdigital condition: A normative reconfiguration of digital didactics beyond neoliberal rationalities',j:'Educational Philosophy and Theory, 59(1-2), 226-239',a:'G. Herrera-Urízar',d:'10.1080/00131857.2026.2736775',l:'2',r:1},
 {y:2026,t:'“It’s a battle to agree on something”: Doing family in the age of streaming platforms',j:'New Media & Society',a:'B. Mateja-Jaworska, M. Nordtug, I. M. Bunea, G. Herrera-Urízar, J. Lahlum-Hortman, F. L. Medrea, P. Rivera-Vargas',d:'10.1177/14614448261509801',l:'1',o:1,r:1},
-{y:2026,t:'La influencia de los mitos tecnológicos en la educación universitaria: legitimación de prácticas y expectativas',j:'Aula Abierta, 55(4), 423-434',a:'G. Herrera-Urízar, A. Moreno-González, R. Aravena-Villarroel, C. Lindín',d:'10.17811/rifie.24301',u:'https://reunido.uniovi.es/index.php/AA/article/view/24301',l:'2',o:1,r:1},
+{h:1,y:2026,t:'La influencia de los mitos tecnológicos en la educación universitaria: legitimación de prácticas y expectativas',j:'Aula Abierta, 55(4), 423-434',a:'G. Herrera-Urízar, A. Moreno-González, R. Aravena-Villarroel, C. Lindín',d:'10.17811/rifie.24301',u:'https://reunido.uniovi.es/index.php/AA/article/view/24301',l:'2',o:1,r:1},
 {y:2026,t:'Critical digital literacy to confront (neo)fascism among young people in the platform era: A narrative review',j:'Journal for Critical Education Policy Studies, 24(2), 181-206',a:'G. Herrera-Urízar',u:'https://jceps.com/wp-content/uploads/2026/09/6.JCEPS242-gustavo-.pdf',l:'1',o:'https://hdl.handle.net/2445/233548',r:1},
 {y:2026,t:'Human–AI alliances in initial teacher education: Curricular conditions in selected syllabi from Chile and Spain',j:'Frontiers in Education, 11, 1998008',a:'G. Herrera-Urízar, S. Cisternas-Negrete',u:'https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1998008/abstract',l:'2',o:1,r:1},
 {y:2026,t:'Neurodidáctica y tecnologías digitales como dispositivos neoliberales de subjetivación en la educación contemporánea',j:'Revista Guillermo de Ockham, 24(1)',a:'G. Herrera-Urízar',d:'10.21500/22563202.8034',c:1,l:'2',o:'https://hdl.handle.net/2445/229385',r:1},
@@ -816,7 +585,7 @@ const P=[
 {y:2024,k:'cap',t:'Los dispositivos neoliberales y sus resistencias en la universidad del siglo XXI',j:'En Ideas y propuestas para pensar la universidad en tiempos de incertidumbre (pp. 173-176). Octaedro',a:'G. Herrera-Urízar, R. Miño-Puigcercós',u:'https://octaedro.com/libro/ideas-y-propuestas-para-pensar-la-universidad-en-tiempos-de-incertidumbre/',l:'2',o:1},
 {y:2025,k:'cap',t:'Mito de la emancipación. ¿Es la tecnología un dispositivo liberador del tiempo y del espacio?',j:'En Mitos EdTech. Desmontando el solucionismo tecnológico en educación (pp. 101-122). Editorial UOC',a:'M. Garcés-Mascareñas, G. Herrera-Urízar',u:'https://www.editorialuoc.com/mitos-edtech',l:'2'},
 {h:1,y:2023,t:'Corporaciones tecnológicas, plataformas digitales y privacidad: comparando los discursos sobre la entrada de las BigTech en la educación pública',j:'Revista Española de Educación Comparada, 42, 221-239',a:'L. Parcerisa, J. Jacovkis, P. Rivera-Vargas, G. Herrera-Urízar',d:'10.5944/reec.42.2023.34417',c:45,l:'1',o:'https://hdl.handle.net/2445/193230',r:1},
-{y:2023,t:'Use of mobile phones in classrooms and digitalisation of educational centres in Barcelona',j:'Education Sciences, 13(1), 21',a:'K. Pozos-Pérez, G. Herrera-Urízar, P. Rivera-Vargas, C. Alonso-Cano',d:'10.3390/educsci13010021',c:25,l:'3',o:'https://hdl.handle.net/2445/215829',r:1},
+{h:1,y:2023,t:'Use of mobile phones in classrooms and digitalisation of educational centres in Barcelona',j:'Education Sciences, 13(1), 21',a:'K. Pozos-Pérez, G. Herrera-Urízar, P. Rivera-Vargas, C. Alonso-Cano',d:'10.3390/educsci13010021',c:25,l:'3',o:'https://hdl.handle.net/2445/215829',r:1},
 {y:2023,t:'Tensiones en los discursos de las escuelas, la administración pública y las Big-Tech respecto al uso de plataformas digitales comerciales en el sistema educativo catalán',j:'Archivos Analíticos de Políticas Educativas, 31(135)',a:'G. Herrera-Urízar, P. Rivera-Vargas, B. Massó-Guijarro, S. Folguera-Álvarez',d:'10.14507/epaa.31.7910',c:4,l:'1',o:'https://hdl.handle.net/2445/233846',r:1},
 {y:2023,t:'La labor docente de las profesoras de educación física en el contexto de la pandemia de COVID-19. Estudio de caso en un centro educativo',j:'Retos, 50, 500-510',a:'J. Páez-Herrera, G. Herrera-Urízar, G. Rolle-Cáceres, R. Yáñez-Sepúlveda et al.',d:'10.47197/retos.v50.99652',c:10,o:1,r:1},
 {y:2023,t:'Motricidad humana y colonialidad. Análisis crítico del currículum escolar en Chile',j:'Estudios Pedagógicos, 49(especial), 321-336',a:'J. Hurtado-Almonacid, J. Páez-Herrera, G. Herrera-Urízar',d:'10.4067/S0718-07052023000300321',c:5,l:'3',o:1,r:1},
@@ -896,7 +665,7 @@ let f='all',lp=0,lj=0;
 const CVA={es:'cv/cv-es.pdf',ca:'cv/cv-ca.pdf',en:'cv/cv-en.pdf',pt:'cv/cv-pt.pdf'};
 const LN={es:'Español',ca:'Català',en:'English',pt:'Português'};
 const OAI='<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M7 11V7a5 5 0 0 1 9.6-2" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="4" y="11" width="16" height="10" rx="1.5" fill="currentColor"/></svg>';
-const oab=(p,h)=>p.o?' <a class="oa" href="'+esc(p.o===1?h:p.o)+'">'+OAI+t('oa')+(typeof p.o==='string'&&p.o.indexOf('/2445/')>0?' · Dipòsit UB':'')+'</a>':'';
+const oab=(p,h)=>p.o?' · <a class="oa" href="'+esc(p.o===1?h:p.o)+'">'+OAI+t('oa')+(typeof p.o==='string'&&p.o.indexOf('/2445/')>0?' · Dipòsit UB':'')+'</a>':'';
 const acts=p=>{const n=P.indexOf(p),b=(a,k)=>'<button type="button" class="dis" aria-expanded="false" aria-controls="dp'+a+n+'" data-a="'+a+'" data-n="'+n+'">'+t(k)+'</button>';return '<div class="acts">'+(p.r?b('a','abs'):'')+b('c','cite')+'</div>'+(p.r?'<div class="dp" id="dpa'+n+'" hidden></div>':'')+'<div class="dp" id="dpc'+n+'" hidden></div>'};
 function fmtDate(d){const loc={es:'es-ES',ca:'ca-ES',en:'en-GB',pt:'pt-BR'}[L];
  if(d.length===4)return d;const [y,m,dd]=d.split('-').map(Number);const dt=new Date(y,m-1,dd||1);
@@ -906,7 +675,7 @@ function renderPubs(){const s=$('q').value.trim().toLowerCase();const K=t('K');
  $('count').textContent=plural(Ls.length,'res');
  if(!Ls.length){$('pubs').innerHTML='<p class="empty">'+t('empty')+'</p>';return}
  $('pubs').innerHTML=[...new Set(Ls.map(p=>p.y))].map(y=>'<div class="year"><h4>'+y+'</h4><ul>'+Ls.filter(p=>p.y===y).map(p=>{const h=href(p);
-  return '<li class="pub">'+thumb(p,h)+'<div><p class="t">'+(h?'<a href="'+esc(h)+'">'+esc(p.t)+'</a>':esc(p.t))+'</p><p class="m">'+au(p)+'. <i>'+esc(p.j)+'</i>'+(f==='all'&&p.k?' <span class="ty">'+K[p.k]+'</span>':'')+(p.c?' <span class="cit">'+plural(p.c,'cit')+'</span>':'')+oab(p,h)+'</p>'+acts(p)+'</div></li>'}).join('')+'</ul></div>').join('')}
+  return '<li class="pub">'+thumb(p,h)+'<div><p class="t">'+(h?'<a href="'+esc(h)+'">'+esc(p.t)+'</a>':esc(p.t))+'</p><p class="m">'+au(p)+'. <i>'+esc(p.j)+'</i>'+(f==='all'&&p.k?' · '+K[p.k]+'':'')+(p.c?' · '+plural(p.c,'cit'):'')+oab(p,h)+'</p>'+acts(p)+'</div></li>'}).join('')+'</ul></div>').join('')}
 // citas: APA 7 y BibTeX generados a partir de los datos
 const noacc=x=>x.normalize('NFD').replace(/[̀-ͯ]/g,'');
 const NOTE=/\s*\((webinar invitado|edición del monográfico|tesis doctoral|tesis|informe final del projecte EdDiT|capítulo I|en prensa|libro, coordinación)\)\s*$/i;
@@ -949,42 +718,58 @@ function bib(p){const {list,etal,role}=parseAu(p.a);const k=p.k||'art';
  const all=[[role?'editor':'author',names],['title',ti],['year',String(p.y)],...F];
  return '@'+type+'{'+key+',\n'+all.map(([a,v])=>'  '+a+' = {'+String(v).replace(/([&%#_$])/g,'\\$1')+'}').concat(raw.map(([a,v])=>'  '+a+' = {'+v+'}')).join(',\n')+'\n}'}
 function renderProj(){const i=LS.indexOf(L),ok=x=>!lj||pjl(x).includes(String(lj));
- const pj=x=>'<li id="pj'+PROJ.indexOf(x)+'"><span class="yr">'+x[0]+'</span><div>'+(LOGO[x[1]]?'<span class="logo'+(LOGO[x[1]][3]?' pic':'')+'"><img src="cov/'+LOGO[x[1]][0]+'" alt="" width="'+LOGO[x[1]][1]+'" height="'+LOGO[x[1]][2]+'" loading="lazy"></span>':'')+'<h4>'+esc(x[1])+(x[2]?'<span class="badge">'+t('ip')+'</span>':'')+'</h4><p>'+x[4][i]+(x[5]?' '+t(x[5]):'')+'</p></div></li>';
+ const pj=x=>'<li id="pj'+PROJ.indexOf(x)+'"><details class="pj"><summary><span class="y">'+x[0]+'</span><h4>'+esc(x[1])+'</h4><span class="ip">'+(x[2]?t('ip'):'')+'</span></summary><div><p>'+x[4][i]+(x[5]?' '+t(x[5]):'')+'</p></div></details></li>';
  const now=PROJ.filter(x=>x[3]&&ok(x)),past=PROJ.filter(x=>!x[3]&&ok(x)),none='<li class="empty">'+t('nonep')+'</li>';
  $('proj-now').innerHTML=now.length?now.map(pj).join(''):none;$('proj-past').innerHTML=past.length?past.map(pj).join(''):none;
- $('pj-st').textContent=lj?plural(now.length+past.length,'nproj'):''}
+ $('past-l').textContent=t('past')+' ('+past.length+')';$('pj-st').textContent=lj?plural(now.length+past.length,'nproj'):''}
+// piezas decorativas en movimiento: portadas, logos e imágenes de prensa ya usadas en la web
+const im=p=>{const n=IMG[p.t]??IMG[p.t.slice(0,40)];return n==null?null:typeof n==='number'?'cov/p'+n+'.jpg':'cov/'+n};
+const cv=u=>{const p=P.find(p=>im(p)===u);return '<a class="cv" tabindex="-1" href="'+esc(href(p))+'" title="'+esc(p.t)+'"><img src="'+u+'" alt="" decoding="async"></a>'};
+const FAN=[['cov/c-izq-monopres.jpg','cov/p40.jpg','cov/c-jovenes-moviles.jpg','cov/c-affac.jpg','cov/c-plataformas-corp.jpg'],['cov/c-ideas-argumentos.jpg','cov/c-ockham.jpg','cov/c-tecnologia-aprendizaje.jpg','cov/p0.jpg','cov/c-propuestas-cambio.jpg'],['cov/c-limite.jpg','cov/p23.jpg','cov/c-educacio2024.jpg','cov/c-edusci.jpg','cov/p62.jpg']];
+const RISE=['cov/c-guia-es.jpg','cov/c-cards-es.jpg','cov/c-informe-final.jpg','cov/c-hablemos-app.jpg','cov/c-sessions.jpg'];
+const LG=[['adcpau.png'],['criteria.png'],['usmov.jpg',2.13],['aidea.png'],['ethtech.png'],['digiproted.jpg',1.153],['platfams.png'],['scu4change.jpg',2.24],['alt4edu.png'],['eddit.jpg',2.233]];
 const lnk=n=>{const np=P.filter(p=>(p.l||'').includes(String(n))).length,nj=PROJ.filter(x=>pjl(x).includes(String(n))).length;return '<p class="lnk">'+(np?'<a href="#publicaciones" data-lp="'+n+'">'+plural(np,'npub')+'</a>':'')+(nj?'<a href="#proyectos" data-lj="'+n+'">'+plural(nj,'nproj')+'</a>':'')+'</p>'};
 let AB=null;
 const absData=()=>AB||(AB=fetch('abs.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(a=>new Map(a.map(x=>[x.t,x.a]))).catch(e=>{AB=null;throw e}));
 function showAbs(pn,a,want){if(!a){pn.innerHTML='<p class="ld">'+t('abse')+'</p>';return}const cur=a.find(([l])=>l===(want||L))||a[0];
  pn.innerHTML='<p class="abt" lang="'+cur[0]+'">'+esc(cur[1])+'</p>'+(a.length>1?'<div class="abl" role="group" aria-label="'+t('absg')+'">'+a.map(([l])=>'<button type="button" data-al="'+l+'" aria-pressed="'+(l===cur[0])+'" lang="'+l+'">'+LN[l]+'</button>').join('')+'</div>':'')}
+// primera frase de la novedad (hasta el cierre del título citado); el resto se muestra al desplegar
+const cut=x=>{const m=x.match(/^(.*?[»”](?:<\/i>)?(?: \([^)]*\))?)[.,]\s+(.*)$/)||x.match(/^(.*?)\.\s+(?=[A-ZÀ-Ú])(.*)$/);return m?[m[1],m[2]]:[x.replace(/\.$/,''),'']};
+let nOpen=false,mOpen=false;
+function renderNews(){const i=LS.indexOf(L);$('news').innerHTML=(nOpen?NW:NW.slice(0,3)).map(n=>{const [a,b]=cut(n.t[i]);return '<li class="tile"><time datetime="'+n.d+'">'+fmtDate(n.d)+'</time><p class="hd">'+(n.u?'<a href="'+esc(n.u)+'">'+a+'</a>':a)+'</p>'+(nOpen&&b?'<p class="more">'+b.charAt(0).toUpperCase()+b.slice(1)+'</p>':'')+'</li>'}).join('');
+ $('news').classList.toggle('open',nOpen);$('news-b').textContent=t(nOpen?'less':'nmore');$('news-b').setAttribute('aria-expanded',nOpen)}
+function renderPress(){$('press').innerHTML=(mOpen?M:M.slice(0,4)).map(m=>'<li><div><a class="tt" href="'+esc(m.u)+'" lang="'+(m.l||(L==='ca'&&m.tc?'ca':'es'))+'">'+esc(L==='ca'&&m.tc?m.tc:m.t)+'</a><p class="note">'+esc(m.s)+(m.p?' · '+t('pod'):'')+(m.v?' · '+t('vid'):'')+(m.c?' · '+t('carta'):'')+(m.w?' · '+t('with')+' '+esc(m.w):'')+'</p></div><time datetime="'+m.d+'">'+fmtDate(m.d)+'</time></li>').join('');
+ $('press-b').textContent=mOpen?t('less'):t('mmore').replace('@',M.length);$('press-b').setAttribute('aria-expanded',mOpen)}
+function lit(){const e=$('lit');e.innerHTML=e.textContent.split(' ').map(w=>'<span>'+w+'</span>').join(' ')}
+function showAll(v){$('all').hidden=!v;$('all-b').setAttribute('aria-expanded',v);$('all-b').textContent=v?t('less'):t('pmore').replace('@',P.length)}
 function apply(){
  const i=LS.indexOf(L);document.documentElement.lang=L;
  const md=document.querySelector('meta[name=description]');if(md)md.content=t('mdesc');
- $('news').innerHTML=NW.map(n=>'<li><time datetime="'+n.d+'">'+fmtDate(n.d)+'</time><p>'+(n.u?'<a href="'+esc(n.u)+'">'+n.t[i]+'</a>':n.t[i])+'</p></li>').join('');
+ renderNews();renderPress();
  document.querySelectorAll('[data-i]').forEach(e=>{const v=T[e.dataset.i];if(v)e.innerHTML=v[i]});
  document.querySelectorAll('[data-i-aria]').forEach(e=>e.setAttribute('aria-label',T[e.dataset.iAria][i]));
- $('photo').alt=t('alt');$('langs').setAttribute('aria-label',t('langs'));$('ids').setAttribute('aria-label',t('ids'));$('nav').setAttribute('aria-label',t('nav'));
- $('kw').setAttribute('aria-label',t('kwl'));$('q').placeholder=t('ph');
+ $('photo').alt=t('alt');$('langs').setAttribute('aria-label',t('langs'));$('ids').setAttribute('aria-label',t('ids'));$('ids2').setAttribute('aria-label',t('ids'));$('a11yg').setAttribute('aria-label',t('n9'));$('nav').setAttribute('aria-label',t('nav'));
+ $('q').placeholder=t('ph');
  document.querySelectorAll('#langs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
  const st=t('st');$('stats').innerHTML=[316,11,13,P.length+M.length].map((n,k)=>'<div><dt>'+st[k]+'</dt><dd>'+n+'</dd></div>').join('');
- document.querySelector('footer').textContent='© '+new Date().getFullYear()+' Gustavo Herrera Urízar';
- $('kw').innerHTML=t('kw').map(k=>'<li>'+k+'</li>').join('');
- $('lines').innerHTML=t('lines').map(([h,d],k)=>{const m=LIMG[LI[k]];return '<article class="card line"><figure><img src="img/l'+(LI[k]+1)+'.jpg" alt="" width="720" height="405" loading="lazy" decoding="async"><figcaption>'+t('photo')+': <a href="'+esc(m[1])+'">'+esc(m[0])+'</a> · <a href="'+esc(m[4])+'">CC '+m[2].toUpperCase().replace('CC0','0')+' '+m[3]+'</a></figcaption></figure><div class="lb"><p class="n" aria-hidden="true">0'+(k+1)+'</p><h3>'+h+'</h3><p>'+d+'</p>'+lnk(k+1)+'</div></article>'}).join('');
+ $('copyr').textContent='© '+new Date().getFullYear()+' Gustavo Herrera Urízar';
+ $('kw').textContent=t('kw').join(' · ');{const k=t('kw'),w=a=>[...a,...a].map(v=>'<span>'+v+'</span>').join('');[...$('words').children].forEach((e,j)=>e.innerHTML=w(j?[...k.slice(4),...k.slice(0,4)]:k))}
+ $('lines').innerHTML=t('lines').map(([h,d],k)=>'<li class="tile pan"><div class="ptx"><h4>'+h+'</h4><p>'+t('lsh')[k]+'</p>'+lnk(k+1)+'<details class="mini"><summary><span>'+t('rm')+'<span class="sr">: '+h+'</span></span></summary><div><p>'+d+'</p></div></details></div><div class="fan" aria-hidden="true">'+FAN[k].map(cv).join('')+'</div></li>').join('');lit();ask();
  renderProj();
  $('seg').setAttribute('aria-label',t('fg'));
  $('seg').innerHTML=t('f').map((n,k)=>{const c=k?P.filter(p=>(p.k||'art')===FK[k]).length:P.length;return '<button type="button" data-f="'+FK[k]+'" aria-pressed="'+(f===FK[k])+'">'+n+' <span class="nb">('+c+')</span></button>'}).join('');
- $('feat').innerHTML=P.filter(p=>p.h).map(p=>'<li><a class="card" href="'+esc(href(p))+'">'+thumb(p).replace('<span class="th" aria-hidden="true">','<span class="th" aria-hidden="true">')+'<span class="j">'+esc(p.j.split(/[.,]/)[0])+' · '+p.y+'</span><span class="t">'+esc(p.t)+'</span><span class="w">'+(p.c?plural(p.c,'cit'):'')+'</span></a></li>').join('');
- $('press').innerHTML=M.map(m=>'<li><a href="'+esc(m.u)+'" lang="'+(m.l||(L==='ca'&&m.tc?'ca':'es'))+'">'+(m.i?'<span class="mi'+(m.v||m.p?' play':'')+'"><img src="'+m.i+'" alt="" width="560" height="315" loading="lazy" decoding="async"></span>':'<span class="mi mph" aria-hidden="true"><span class="q">“</span><span class="o">'+esc(m.s)+'</span></span>')+'<span class="src" lang="'+L+'">'+esc(m.s)+(m.p?' · '+t('pod'):'')+(m.v?' · '+t('vid'):'')+(m.c?' · '+t('carta'):'')+' · '+fmtDate(m.d)+'</span><span class="tt">'+esc(L==='ca'&&m.tc?m.tc:m.t)+'</span>'+(m.w?'<span class="src" lang="'+L+'">'+t('with')+' '+esc(m.w)+'</span>':'')+'</a></li>').join('');
- $('tl-pos').innerHTML=POS.map(([y,x])=>'<li><b>'+y.replace('@',t('actual'))+'</b><span>'+x[i]+'</span></li>').join('');
- $('tl-edu').innerHTML=EDU.map(([y,x])=>'<li><b>'+y+'</b><span>'+x[i]+'</span></li>').join('');
- [['tl-est',EST],['tl-doc',DOC],['tl-mer',MER]].forEach(([id,A])=>{$(id).innerHTML=A.map(([y,x])=>'<li>'+(/^[0-9]/.test(y)?'<b>'+y.replace('@',t('actual'))+'</b>':'')+'<span>'+x[i]+'</span></li>').join('')});
+ $('feat').innerHTML=P.filter(p=>p.h).map(p=>'<li>'+thumb(p)+'<div><a class="tt" href="'+esc(href(p))+'">'+esc(p.t)+'</a><p class="note">'+esc(p.j.split(/[.,]/)[0])+', '+p.y+(p.c?' · '+plural(p.c,'cit'):'')+'</p></div></li>').join('');
+
+ const ps=a=>a.map(([y,x])=>'<li><span class="y">'+y.replace('@',t('actual'))+'</span><span>'+x[i]+'</span></li>').join('');$('tl-pos').innerHTML=ps(POS.slice(0,3));$('tl-posp').innerHTML=ps(POS.slice(3));
+ $('tl-edu').innerHTML=EDU.map(([y,x])=>'<li><span class="y">'+y+'</span><span>'+x[i]+'</span></li>').join('');
+ [['tl-est',EST],['tl-doc',DOC],['tl-mer',MER]].forEach(([id,A])=>{$(id).innerHTML=A.map(([y,x])=>'<li><span class="y">'+(/^[0-9]/.test(y)?y.replace('@',t('actual')):'')+'</span><span>'+x[i]+'</span></li>').join('')});
  const lo='<option value="0">'+t('lall')+'</option>'+t('lines').map(([h],k)=>'<option value="'+(k+1)+'">'+h+'</option>').join('');
  $('lp').innerHTML=lo;$('lp').value=lp;$('lj').innerHTML=lo;$('lj').value=lj;
  $('svl').innerHTML=t('svt').map(x=>'<li>'+x+'</li>').join('');
- if(CVA[L]){$('cvdl').href=CVA[L];$('cvrow').hidden=false}
+ $('cvdl').href=CVA[L];$('all-b').textContent=$('all').hidden?t('pmore').replace('@',P.length):t('less');
  renderPubs();a11yStatus('');
 }
+$('news-b').addEventListener('click',()=>{nOpen=!nOpen;renderNews()});$('press-b').addEventListener('click',()=>{mOpen=!mOpen;renderPress()});$('all-b').addEventListener('click',()=>showAll($('all').hidden));
 $('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;f=b.dataset.f;$('seg').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderPubs()});
 $('q').addEventListener('input',renderPubs);
 $('pubs').addEventListener('click',async e=>{
@@ -1000,19 +785,20 @@ $('pubs').addEventListener('click',async e=>{
  try{await navigator.clipboard.writeText(isB?bib(p):apa(p));b.textContent='✓ '+t('ccop');$('cite-st').textContent=t('cdone');setTimeout(()=>{b.textContent=lab;$('cite-st').textContent=''},2500)}
  catch(err){const el=isB?pn.querySelector('pre'):pn.querySelector('.apa');el.hidden=false;const r=document.createRange();r.selectNodeContents(el);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);$('cite-st').textContent=t('cfail')}});
 const setF=v=>{f=v;$('seg').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.f===f))};
-const goTo=el=>{el.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});el.focus({preventScroll:true})};
+const goTo=el=>{el.scrollIntoView({block:'start',behavior:mv()?'smooth':'auto'});el.focus({preventScroll:true})};
 $('lp').addEventListener('change',()=>{lp=+$('lp').value;renderPubs()});
 $('lj').addEventListener('change',()=>{lj=+$('lj').value;renderProj()});
 $('lines').addEventListener('click',e=>{const a=e.target.closest('a[data-lp],a[data-lj]');if(!a)return;e.preventDefault();
- if(a.dataset.lp){lp=+a.dataset.lp;$('lp').value=lp;setF('all');$('q').value='';renderPubs();goTo($('lp'))}
- else{lj=+a.dataset.lj;$('lj').value=lj;renderProj();goTo($('lj'))}});
+ if(a.dataset.lp){showAll(true);lp=+a.dataset.lp;$('lp').value=lp;setF('all');$('q').value='';renderPubs();goTo($('lp'))}
+ else{lj=+a.dataset.lj;$('lj').value=lj;renderProj();$('past').open=true;goTo($('lj'))}});
 let DL=null;try{if(window.claude&&typeof window.claude.use==='function')window.claude.use('downloads').then(d=>{DL=d}).catch(()=>{})}catch(err){}
 $('cvdl').addEventListener('click',async e=>{if(!DL)return;e.preventDefault();const st=$('cv-st');st.textContent='';
  try{const r=await fetch($('cvdl').href);if(!r.ok)throw {code:'unavailable'};const bl=await r.blob();const res=await DL.save({filename:'CV-Gustavo-Herrera-Urizar-'+L+'.pdf',data:bl});if(res&&res.status==='saved')st.textContent=t('cvok')}
  catch(err){const c=err&&err.code;if(c==='declined')return;if(c==='rate_limited'){st.textContent=t('cvwait');return}if(c==='host_unavailable'){st.textContent=t('cvhost');return}DL=null;st.textContent=t('cvfail')}});
 
 $('langs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;L=b.dataset.l;prefs.l=L;save();apply();try{if(location.hash.slice(1)!==L)location.replace('#'+L)}catch(err){}});
-addEventListener('hashchange',()=>{const l=urlL();if(l&&l!==L){L=l;apply()}});
+const openH=()=>{const e=$(location.hash.slice(1));if(e&&e.tagName==='DETAILS'){e.open=true;e.scrollIntoView()}};
+addEventListener('hashchange',()=>{openH();const l=urlL();if(l&&l!==L){L=l;apply()}});
 // accesibilidad
 const FS=[.9,1,1.12,1.25,1.4,1.6];let fi=FS.indexOf(prefs.fs);if(fi<0)fi=1;
 function a11yStatus(msg){$('a11y-st').textContent=msg}
@@ -1026,11 +812,33 @@ $('fs+').addEventListener('click',()=>{if(fi<FS.length-1)fi++;prefs.fs=FS[fi];sa
 $('fs0').addEventListener('click',()=>{fi=1;prefs.fs=1;save();setA11y(t('fsnow')+' 100 %')});
 $('hc').addEventListener('click',()=>{prefs.hc=!prefs.hc;save();setA11y(t('hc')+': '+t(prefs.hc?'on':'off'))});
 $('ul').addEventListener('click',()=>{prefs.ul=!prefs.ul;save();setA11y(t('ul')+': '+t(prefs.ul?'on':'off'))});
-apply();setA11y();$('fs0').textContent=Math.round(FS[fi]*100)+' %';
+// movimiento: todo depende del avance de la página; se desactiva con la preferencia del sistema o el botón de accesibilidad
+const RM=matchMedia('(prefers-reduced-motion: reduce)'),mv=()=>!(prefs.mv??RM.matches),cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),es=v=>1-(1-v)**3;
+{const ws=[...new Set(P.filter(p=>!p.h).map(im).filter(Boolean))].slice(0,28);[...$('wall').children].forEach((d,k)=>d.innerHTML=ws.filter((_,j)=>j%2===k).map(cv).join(''));
+$('rise').innerHTML=RISE.map(cv).join('');$('logos').firstChild.innerHTML=[...LG,...LG].map(([f,q])=>'<span'+(q?' class="f" style="--r:'+q+'"':'')+'><img src="cov/l-'+f+'" alt="" decoding="async"></span>').join('');
+$('show').firstChild.innerHTML=M.filter(m=>m.i&&!m.i.includes('eldiario-2026')).map(m=>'<a tabindex="-1" href="'+esc(m.u)+'" title="'+esc(m.s+': '+m.t)+'"><img src="'+m.i+'" alt="" decoding="async"></a>').join('')}
+var tick=0;
+function move(){tick=0;const on=mv(),H=innerHeight,W=innerWidth,see=e=>{const b=e.getBoundingClientRect();return b.top<H&&b.bottom>0?b:null},pr=b=>on?(H-b.top)/(H+b.height):.5;let b;
+
+ if(b=see($('lit'))){const w=$('lit').children,n=cl((H*.86-b.top)/(H*.4+b.height))*w.length;for(let i=0;i<w.length;i++)w[i].classList.toggle('on',i<n)}
+ if(b=see($('words'))){const p=pr(b),[a,c]=$('words').children;a.style.transform=`translateX(${-p*W*.55}px)`;c.style.transform=`translateX(${p*W*.5}px)`}
+ document.querySelectorAll('.fan').forEach(f=>{const b=see(f);if(!b)return;const p=on?es(cl((H*1.02-b.top)/(H*.62))):1,g=Math.max(26,(b.width/2-f.firstChild.offsetWidth)/2);[...f.children].forEach((a,k)=>{const d=k-2;a.style.transform=`translate(${d*g*p}px,${d*d*5*p+(1-p)*36}px) rotate(${d*7*p}deg)`})});
+ if(b=see($('logos')))$('logos').firstChild.style.transform=`translateX(${-60-pr(b)*620}px)`;
+ if(b=see($('rise')))[...$('rise').children].forEach((a,k)=>{const d=Math.abs(k-2),p=on?es(cl((H*1.05-b.top)/(H*.6)-d*.12)):1;a.style.transform=`translateY(${(1-p)*260+d*16}px) rotate(${(k-2)*3*p}deg)`});
+ if(b=see($('wall'))){const p=on?pr(b):.4,[a,c]=$('wall').children;a.style.transform=`translateX(${-p*560}px)`;c.style.transform=`translateX(${p*560}px)`}
+ if(b=see($('show'))){const q=$('show').firstChild,n=q.children.length,w=q.firstChild.offsetWidth,x=W/2-w/2-cl(pr(b)*1.25-.12)*(n-1)*w*.62;q.style.transform=`translateX(${x}px)`;[...q.children].forEach((a,k)=>{const d=cl(Math.abs(x+k*w+w/2-W/2)/w,0,1.6);a.style.transform=`scale(${1-d*.13})`;a.style.opacity=1-d*.3})}}
+function ask(){tick||(tick=requestAnimationFrame(move))}addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);
+const count=()=>$('stats').querySelectorAll('dd').forEach(e=>{const n=+e.textContent,t0=performance.now();(function f(n0){const k=cl((n0-t0)/1300);e.textContent=Math.round(n*(1-(1-k)**4));k<1&&requestAnimationFrame(f)})(t0)});
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.unobserve(e.target);if(e.target.id==='stats'&&mv())count()}}),{rootMargin:'0px 0px -10% 0px'});
+document.querySelectorAll('main h2,.big,.bio,#stats,#news,#lines,.pfil,#proj-now,#past,.dark,#feat,#press,#tl-pos,.acc,.ctr,.mail,.addr,#ids2').forEach(e=>{e.classList.add('rv');if(/^(news|feat|stats)$/.test(e.id))e.classList.add('st');seen.observe(e)});
+function setMv(){document.documentElement.classList.toggle('mo',mv());$('mv').setAttribute('aria-pressed',!mv());ask()}
+$('mv').addEventListener('click',()=>{prefs.mv=mv();save();setMv();a11yStatus(t('mov')+': '+t(prefs.mv?'on':'off'))});RM.addEventListener('change',setMv);
+apply();setA11y();setMv();openH();$('fs0').textContent=Math.round(FS[fi]*100)+' %';
 // menú activo
 const links=[...document.querySelectorAll('#menu a')];
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>{const on=a.getAttribute('href')==='#'+e.target.id;a.classList.toggle('on',on);on?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current')})}),{rootMargin:'-30% 0px -60% 0px'});
-document.querySelectorAll('main section').forEach(s=>io.observe(s));
+document.querySelectorAll('main>section,.hero').forEach(s=>io.observe(s));
+new IntersectionObserver(([e])=>$('bar').classList.toggle('past',!e.isIntersecting),{rootMargin:'-60px 0px 0px 0px'}).observe($('h-name'));
 $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('gustavo.herrera@ub.edu');$('status').textContent=t('copied')}catch(e){$('status').textContent=t('nocopy')}setTimeout(()=>$('status').textContent='',4000)});
 }
 </script>
