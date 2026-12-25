@@ -116,11 +116,11 @@ button,input,select{font:inherit;letter-spacing:inherit;color:inherit}button{cur
 .menu a{display:flex;align-items:center;min-height:52px;font-size:var(--s);color:var(--ink)}.menu a:hover{color:var(--acc);text-decoration:none}.menu a.on{color:var(--acc);font-weight:500}
 .langs{display:flex;justify-self:end;margin-right:-10px}.langs button{min-width:38px;min-height:44px;font-size:var(--s);color:var(--soft)}.langs button:hover{color:var(--acc)}
 .langs button[aria-pressed=true]{color:var(--ink);font-weight:600}
-.hero{text-align:center;padding:clamp(40px,5vw,60px) 22px clamp(56px,7vw,88px)}
-.photo{display:block;width:152px;height:152px;border-radius:50%;object-fit:cover;margin:0 auto 28px}
+.hero{text-align:center;padding:clamp(28px,3vw,40px) 22px clamp(56px,7vw,88px)}
+.photo{display:block;width:152px;height:152px;border-radius:50%;object-fit:cover;margin:0 auto 20px}
 .hero h1{font-size:clamp(2.75rem,8vw,5.5rem);line-height:1.04;letter-spacing:-.035em}
 .role{color:var(--soft);font-size:var(--l);margin-top:16px;text-wrap:balance}
-.role{line-height:1.4}.phd{margin-top:16px;display:grid;gap:4px;color:var(--soft);text-wrap:balance}
+.role{line-height:1.4}.phd{margin-top:16px;display:grid;gap:4px;color:var(--soft);text-wrap:balance}.sgr{display:block;font-size:var(--s)}
 .say{font-size:var(--xl);line-height:1.2;letter-spacing:-.02em;font-weight:500;max-width:22em;margin:28px auto 0;text-wrap:balance}
 .go{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:32px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 24px;border-radius:999px;border:1px solid var(--acc);color:var(--acc);font-size:var(--m);text-align:center;transition:background-color .2s,color .2s}
@@ -246,7 +246,7 @@ footer .prose{margin:0}.ctl{display:flex;align-items:center;gap:12px}.a11y butto
 <img class="photo" src="foto.jpg" width="238" height="238" alt="Retrato de Gustavo Herrera Urízar" id="photo">
 <h1 id="h-name">Gustavo Herrera Urízar</h1>
 <p class="role"><span data-i="role">Profesor del Departamento de Didáctica y Organización Educativa</span><br><span data-i="fac">Facultad de Educación · Universitat de Barcelona</span></p>
-<ul class="phd"><li data-i="phd1">Doctor en Filosofía Contemporánea y Estudios Clásicos, Universitat de Barcelona</li><li data-i="phd2">Doctor en Políticas y Gestión Educativa, Universidad de Playa Ancha (Chile)</li></ul>
+<ul class="phd"><li data-i="phd1">Doctor en Políticas y Gestión Educativa, Universidad de Playa Ancha (Chile), 2021</li><li data-i="phd2">Doctor en Filosofía Contemporánea y Estudios Clásicos, Universitat de Barcelona, 2025</li><li data-i="esb">Investigador miembro de Esbrina <span class="sgr">(2025 SGR 00404, 2026-2028; antes 2021 SGR 00686, 2022-2025; Generalitat de Catalunya)</span></li></ul>
 <p class="say" data-i="h1">Criterio pedagógico frente a la plataformización de la escuela</p>
 <div class="go"><a class="btn k" href="#publicaciones" data-i="n4">Publicaciones</a><a class="btn" id="cvdl" href="#" target="_blank" rel="noopener" data-i="cvs">CV en PDF</a></div>
 <p class="note" id="cv-st" role="status" aria-live="polite"></p>
@@ -315,8 +315,9 @@ ids:[`Perfiles académicos`,`Perfils acadèmics`,`Academic profiles`,`Perfis aca
 nav:[`Secciones`,`Seccions`,`Sections`,`Seções`],
 alt:[`Retrato de Gustavo Herrera Urízar`,`Retrat de Gustavo Herrera Urízar`,`Portrait of Gustavo Herrera Urízar`,`Retrato de Gustavo Herrera Urízar`],
 role:[`Profesor del Departamento de Didáctica y Organización Educativa`,`Professor del Departament de Didàctica i Organització Educativa`,`Lecturer, Department of Didactics and Educational Organisation`,`Professor do Departamento de Didática e Organização Educacional`],
-phd1:[`Doctor en Filosofía Contemporánea y Estudios Clásicos, Universitat de Barcelona`,`Doctor en Filosofia Contemporània i Estudis Clàssics, Universitat de Barcelona`,`PhD in Contemporary Philosophy and Classical Studies, University of Barcelona`,`Doutor em Filosofia Contemporânea e Estudos Clássicos, Universidade de Barcelona`],
-phd2:[`Doctor en Políticas y Gestión Educativa, Universidad de Playa Ancha (Chile)`,`Doctor en Polítiques i Gestió Educativa, Universidad de Playa Ancha (Xile)`,`PhD in Educational Policy and Management, Universidad de Playa Ancha (Chile)`,`Doutor em Políticas e Gestão Educacional, Universidad de Playa Ancha (Chile)`],
+phd1:[`Doctor en Políticas y Gestión Educativa, Universidad de Playa Ancha (Chile), 2021`,`Doctor en Polítiques i Gestió Educativa, Universidad de Playa Ancha (Xile), 2021`,`PhD in Educational Policy and Management, Universidad de Playa Ancha (Chile), 2021`,`Doutor em Políticas e Gestão Educacional, Universidad de Playa Ancha (Chile), 2021`],
+phd2:[`Doctor en Filosofía Contemporánea y Estudios Clásicos, Universitat de Barcelona, 2025`,`Doctor en Filosofia Contemporània i Estudis Clàssics, Universitat de Barcelona, 2025`,`PhD in Contemporary Philosophy and Classical Studies, University of Barcelona, 2025`,`Doutor em Filosofia Contemporânea e Estudos Clássicos, Universidade de Barcelona, 2025`],
+esb:[`Investigador miembro de Esbrina <span class="sgr">(2025 SGR 00404, 2026-2028; antes 2021 SGR 00686, 2022-2025; Generalitat de Catalunya)</span>`,`Investigador membre d'Esbrina <span class="sgr">(2025 SGR 00404, 2026-2028; abans 2021 SGR 00686, 2022-2025; Generalitat de Catalunya)</span>`,`Researcher and member of the Esbrina research group <span class="sgr">(2025 SGR 00404, 2026-2028; previously 2021 SGR 00686, 2022-2025; Government of Catalonia)</span>`,`Pesquisador membro do Esbrina <span class="sgr">(2025 SGR 00404, 2026-2028; antes 2021 SGR 00686, 2022-2025; Generalitat de Catalunya)</span>`],
 dept:[`Departamento de Didáctica y Organización Educativa`,`Departament de Didàctica i Organització Educativa`,`Department of Didactics and Educational Organisation`,`Departamento de Didática e Organização Educacional`],
 fac:[`Facultad de Educación · Universitat de Barcelona`,`Facultat d'Educació · Universitat de Barcelona`,`Faculty of Education · University of Barcelona`,`Faculdade de Educação · Universidade de Barcelona`],
 n1:[`Inicio`,`Inici`,`Home`,`Início`],n2:[`Investigación`,`Recerca`,`Research`,`Pesquisa`],n3:[`Proyectos`,`Projectes`,`Projects`,`Projetos`],
